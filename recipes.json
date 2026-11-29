@@ -3523,7 +3523,7 @@
       {
         "amount": 333,
         "name": "Mie",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -3535,26 +3535,26 @@
       {
         "amount": 1,
         "name": "Bahmi special mix",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 400,
         "name": "Peultjes",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 250,
         "name": "Taugé",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-006-img-5.jpeg]"
+    "n": [],
+    "s": [
+      "Volg de aanwijzing op de verpakking."
     ],
-    "s": [],
     "t": "Japans"
   },
   {
