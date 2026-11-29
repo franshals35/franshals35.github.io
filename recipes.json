@@ -2063,19 +2063,19 @@
       {
         "amount": 300,
         "name": "Kipfilet",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 750,
         "name": "Doperwten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 6,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -2087,25 +2087,25 @@
       {
         "amount": 1,
         "name": "Maïzena",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 0.5,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -2115,9 +2115,7 @@
         "unit": null
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-005-img-4.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Snij de kipfilet in heel kleine en dunne stukjes (zodat ze straks snel gaar zijn). Maak een papje van de Maizena, rijstwijn (of gemberwijn), 1/2 tl zout en wat peper, meng dit door de kipfilet. Klop de eieren los met wat zout. Maak de wok heel heet met wat olie. Voeg de kip bij de eieren, even omroeren en bak dit samen in 1 a 2 minutjes gaar. Voeg dan de doperwten en de sojasaus naar smaak toe, en even doorwarmen."
     ],
