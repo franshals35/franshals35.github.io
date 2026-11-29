@@ -1,7 +1,11 @@
 {
   "t": "Lasagna - trad.",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 16,
@@ -13,19 +17,19 @@
       "amount": 250,
       "unit": "g",
       "name": "Gehakt, runder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 210,
       "unit": "g",
       "name": "Tomaten puree",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -37,7 +41,7 @@
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 10,
@@ -49,13 +53,13 @@
       "amount": null,
       "unit": null,
       "name": "Oregano",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1.5,
       "unit": "tl",
       "name": "Paprikapoeder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -67,13 +71,13 @@
       "amount": 0.5,
       "unit": "tl",
       "name": "Sambal",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "tl",
       "name": "Suiker",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -85,31 +89,31 @@
       "amount": 6,
       "unit": "el",
       "name": "Olie",
-      "note": null
+      "note": ""
     },
     {
       "amount": 6,
       "unit": "el",
       "name": "Bloem",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Melk",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -125,11 +129,5 @@
     "1/3 tomatensaus, vellen, 1/3 bechamel, plakken kaas",
     "en dat drie keer.",
     "Afdekken met aluminium-folie en in de oven. Na 30 min. de folie verwijderen en nog 15 min. in de oven laten. Als het \"knettert\" is het klaar."
-  ],
-  "n": [
-    "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-007-img-6.jpeg]"
-  ],
-  "g": [
-    "vlees"
   ]
 }
