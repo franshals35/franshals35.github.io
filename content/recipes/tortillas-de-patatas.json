@@ -1,37 +1,43 @@
 {
   "t": "Tortillas de patatas",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [
+    "a la manera de Ana Valero para dos personas"
+  ],
   "i": [
     {
       "amount": 3,
       "unit": "st",
       "name": "Courgette",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1000,
       "unit": "g",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 200,
       "unit": "g",
       "name": "Schouderham",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 9,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 400,
@@ -43,13 +49,13 @@
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -59,12 +65,5 @@
     "Voeg de courgette toe, en bak nog eens 12 minuten (af en toe omscheppen natuurlijk).",
     "Laat daarna de inhoud van de pan uitlekken (in vergiet). Meng dit in een schaal met de eieren, zout, peper en stukjes ham.",
     "Het mengsel terug in de pan op lager vuur om tot omelet te worden. Halverwege (7 min) m.b.v. een bord omkeren (pas op dat er geen olie op je arm komt!), en nog eens 5 min bakken."
-  ],
-  "n": [
-    "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-013-img-12.jpeg]",
-    "a la manera de Ana Valero para dos personas"
-  ],
-  "g": [
-    "vlees"
   ]
 }
