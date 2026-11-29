@@ -6346,31 +6346,31 @@
       {
         "amount": 3,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 8,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 500,
         "name": "Wortels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 75,
         "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -6382,19 +6382,19 @@
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 0.5,
         "name": "Ketoembar",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -6404,9 +6404,7 @@
         "unit": "g"
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-009-img-8.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Wortelsalade; ook in dit receptenboek",
       "Spekjes uitbakken, met aan het eind de knoflook erdoor. Pasta koken (zonder olijfolie!), afgieten (beetje bewaren: hoeveelheid als een klein beetje jus), 1 minuut afkoelen, opgeklopt eieren erbij en 1,5 min. laten garen in de pasta. Dan uitgebakken spekjes erbij, beetje kookvocht en de kaas erin laten smelten. op bord doen en met peper eroverheen."
