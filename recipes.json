@@ -10180,31 +10180,31 @@
       {
         "amount": 3,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1000,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 200,
         "name": "Schouderham",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 2,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 9,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -10216,18 +10216,17 @@
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-013-img-12.jpeg]",
       "a la manera de Ana Valero para dos personas"
     ],
     "s": [
