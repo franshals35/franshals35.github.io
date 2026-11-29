@@ -1,25 +1,31 @@
 {
   "t": "Spieks en Graans",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [
+    "a la manera de Ana Valero para dos personas"
+  ],
   "i": [
     {
       "amount": 1000,
       "unit": "g",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 10,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 200,
@@ -31,13 +37,13 @@
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -46,12 +52,5 @@
     "Laat daarna de inhoud van de pan uitlekken (in vergiet). Meng dit in een schaal met de eieren, zout, peper.",
     "Het mengsel terug in de pan op lager vuur om tot omelet te worden. Halverwege (7 min) m.b.v. een bord omkeren (pas op dat er geen olie op je arm komt!), en nog eens 5 min bakken.",
     "Serveren met griekse salade."
-  ],
-  "n": [
-    "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-010-img-9.jpeg]",
-    "a la manera de Ana Valero para dos personas"
-  ],
-  "g": [
-    "vega"
   ]
 }
