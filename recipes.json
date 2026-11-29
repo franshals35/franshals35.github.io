@@ -10776,85 +10776,83 @@
       {
         "amount": 200,
         "name": "Gehakt, runder",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 400,
         "name": "Meiraap",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 75,
         "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 140,
         "name": "Tomaten puree",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 230,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 150,
         "name": "Boter",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 100,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": null,
         "name": "Italiaanse kruiden",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-015-img-14.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Het deeg.",
       "Boter in de schaal en even verwarmen om het zacht te maken. Bloem, eiwit en water toevoegen en het geheel kneden met een houten lepel. Deeg 2-24 uur laten rusten in koelkast (dan wordt het wat steviger).",
