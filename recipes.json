@@ -339,7 +339,7 @@
       {
         "amount": 1,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -351,25 +351,23 @@
       {
         "amount": 0.5,
         "name": "Champignons soep geconcentreerd",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 600,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-002-img-1.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Kook de aardppels en stamp ze tot een pureen met zout/peper en nootmuskaat. Bloemkool in kleine roosjes verdelen. Bak het gehakt rul in de pan. Doe de knoflook erbij. Bloemkool 2-3 minuten meebakken, daarna deksel op de pan en 10 minuten zacht laten stoven met een scheutje water (regelmatig omscheppen). Daarna de prei in halve ringen snijden en extra 5 minuten meestoven. Champignonsaus toevoegen en goed laten doorwarmen.",
       "Serveren met de aardappel puree."
