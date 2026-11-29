@@ -4666,19 +4666,19 @@
       {
         "amount": 250,
         "name": "Gehakt, runder",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 3,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 210,
         "name": "Tomaten puree",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -4690,7 +4690,7 @@
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -4702,13 +4702,13 @@
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 1.5,
         "name": "Paprikapoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
@@ -4720,13 +4720,13 @@
       {
         "amount": 0.5,
         "name": "Sambal",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 3,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
@@ -4738,37 +4738,35 @@
       {
         "amount": 6,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 6,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-007-img-6.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Bolognesesaus:",
       "Ui en knoflook snipperen en in een grote koekenpan met wat olijfolie fruiten.",
