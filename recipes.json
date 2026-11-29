@@ -5074,25 +5074,25 @@
       {
         "amount": 400,
         "name": "Champignons",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1000,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 150,
         "name": "Ontbijtspek",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Sla",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -5104,19 +5104,17 @@
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Azijn",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-008-img-7.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Schil de aardappels en snij ze in blokjes, doe deze met een laagje water 10 min in de magnetron. Maak de champignons schoon en snij deze in plakjes. Snij de boterhammen in blokjes. Verdeel de sla over de borden, en doe hier een dressing overheen.. Bak in de eerste pan de boterhamblokjes in olijfolie tot croutons. Haal ze eruit, verdeel ze over de borden en bak daarna de aardappelblokjes in boter bruin op hoog vuur in 12 minuten. Bak in een tweede droge koekenpan het spek uit, verdeel dit ook over de borden. Bak in het restant spekvet de champignons. Verdeel de champignons en de aardappels over de borden en serveer."
     ],
