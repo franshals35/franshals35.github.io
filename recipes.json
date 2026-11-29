@@ -1125,13 +1125,13 @@
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -1143,13 +1143,13 @@
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 150,
         "name": "Mais",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -1161,19 +1161,17 @@
       {
         "amount": 0.125,
         "name": "Chili poeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 0.5,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-003-img-2.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Laat bonen en mais uitlekken. Snij paprika in blokjes.",
       "Bak uien, en later knoflook.",
