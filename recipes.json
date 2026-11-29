@@ -9138,7 +9138,7 @@
       {
         "amount": 14,
         "name": "Bladerdeeg",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -9150,13 +9150,13 @@
       {
         "amount": 165,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 50,
         "name": "Paneermeel",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -9168,25 +9168,25 @@
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Nootmuskaat",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 7,
         "name": "Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -9210,7 +9210,7 @@
       {
         "amount": null,
         "name": "Tijm",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -9222,13 +9222,11 @@
       {
         "amount": 3,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
-    "n": [
-      "[Extracted image: /home/user/tool-results/ocr/a09b2e3e-0f58-46df-963c-592b1add9a8c/images/001-011-img-10.jpeg]"
-    ],
+    "n": [],
     "s": [
       "Kook de eieren hard (6 minuten), en pel ze. Ontdooi de plakjes bladerdeeg. Ontdooi de spinazie, en druk het meeste vocht eruit in een zeef met een lepel. Meng het met de kaas en de paneermeel, nootmuskaat, peper en zout. Verwarm oven voor. Verdeel het spinaziemengsel in 7 gedeelten, omhul elk ei met het spinaziemengsel, leg dit op een plakje en dek af met nog een uitgerekt plakje. Druk de randen vast met een vork. Snij de randjes eraf om een echt rondje te krijgen. Plaats de bollen op bakpapier op een bakplaat, en bak in de oven op 200 graden in 30 minuten af.",
       "Snij de tomaten in kleine partjes. Snipper de ui zeer fijn en meng dit met de tomaten. Maak een dressing van 3 delen olie, 1 deel wijnazijn, 3 theelepels suiker, tijm en basilicum."
