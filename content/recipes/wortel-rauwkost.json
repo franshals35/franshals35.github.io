@@ -1,55 +1,60 @@
 {
   "t": "Wortel rauwkost",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega",
+    "salade"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 500,
       "unit": "g",
       "name": "Wortels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 75,
       "unit": "g",
       "name": "Rozijnen",
-      "note": null
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "dl",
-      "note": "Appelsap"
+      "amount": 100,
+      "unit": "ml",
+      "name": "Appelsap",
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Citroen sap",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "tl",
       "name": "Ketoembar",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -58,10 +63,5 @@
     "2. Giet de rozijnen in een zeef en vang het vocht op.",
     "3. Maak van het vocht met de mosterd, peper en zout een dressing.",
     "4. Schrap de wortelen en rasp ze grof. Meng alles door elkaar."
-  ],
-  "n": [],
-  "g": [
-    "vega",
-    "salade"
   ]
 }
