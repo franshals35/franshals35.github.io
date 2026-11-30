@@ -1,37 +1,41 @@
 {
   "t": "Sate saus van pindakaas",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "salade"
+  ],
+  "b": 3,
+  "n": [],
   "i": [
-    {
-      "amount": 1,
-      "unit": "el",
-      "name": "Pindakaas",
-      "note": null
-    },
     {
       "amount": 3,
       "unit": "el",
+      "name": "Pindakaas",
+      "note": "60 gram"
+    },
+    {
+      "amount": 100,
+      "unit": "ml",
       "name": "Melk",
-      "note": null
-    },
-    {
-      "amount": 1,
-      "unit": "tl",
-      "name": "Ketjap Manis",
-      "note": null
-    },
-    {
-      "amount": 0.5,
-      "unit": "tl",
-      "name": "Gemberpoeder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
+      "unit": "el",
+      "name": "Ketjap Manis",
+      "note": "30 gram"
+    },
+    {
+      "amount": 0.25,
       "unit": "tl",
-      "name": "Citroen sap",
-      "note": null
+      "name": "Gemberpoeder",
+      "note": ""
+    },
+    {
+      "amount": 0.25,
+      "unit": "tl",
+      "name": "Knoflook poeder",
+      "note": ""
     },
     {
       "amount": null,
@@ -42,15 +46,11 @@
     {
       "amount": 0.25,
       "unit": "tl",
-      "name": "Suiker",
-      "note": null
+      "name": "Maizena",
+      "note": ""
     }
   ],
   "s": [
-    "Dit is voor 1 persoon, in kleine koekenpan verwarmen en mengen."
-  ],
-  "n": [],
-  "g": [
-    "salade"
+    "Dit is voor 3 personen, in kleine koekenpan verwarmen en mengen."
   ]
 }
