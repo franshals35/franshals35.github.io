@@ -1,3 +1,0 @@
----
-name: "Gerookte kipfilet"
----

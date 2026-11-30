@@ -1,3 +1,0 @@
----
-name: "Pakje droge soep"
----

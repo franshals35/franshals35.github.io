@@ -1,3 +1,0 @@
----
-name: "Gepelde Tomaten"
----

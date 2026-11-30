@@ -1,3 +1,0 @@
----
-name: "Lange vingers"
----

@@ -1,3 +1,0 @@
----
-name: "Tonijn uit blik"
----

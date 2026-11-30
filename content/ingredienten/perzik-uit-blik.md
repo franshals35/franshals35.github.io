@@ -1,3 +1,0 @@
----
-name: "Perzik uit blik"
----

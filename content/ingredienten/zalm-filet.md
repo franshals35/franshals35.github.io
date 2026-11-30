@@ -1,3 +1,0 @@
----
-name: "Zalm filet"
----

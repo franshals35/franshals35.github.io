@@ -1,3 +1,0 @@
----
-name: "Tandoori kruiden"
----

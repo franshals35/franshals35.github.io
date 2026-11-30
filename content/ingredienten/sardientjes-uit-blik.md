@@ -1,3 +1,0 @@
----
-name: "Sardientjes uit blik"
----

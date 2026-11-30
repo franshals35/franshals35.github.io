@@ -1,3 +1,0 @@
----
-name: "Spekjes, gerookt"
----

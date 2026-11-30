@@ -1,3 +1,0 @@
----
-name: "Sweet Chili sauce"
----

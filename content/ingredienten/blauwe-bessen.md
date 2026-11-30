@@ -1,3 +1,0 @@
----
-name: "Blauwe bessen"
----

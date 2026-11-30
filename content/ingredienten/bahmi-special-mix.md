@@ -1,3 +1,0 @@
----
-name: "Bahmi special mix"
----
