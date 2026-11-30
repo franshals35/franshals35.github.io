@@ -1,61 +1,65 @@
 {
   "t": "Spitse bonen",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 1.2,
       "unit": "kg",
       "name": "Spitskool",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Kidney Bonen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "tl",
       "name": "Kerriepoeder",
-      "note": null
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "dl",
-      "note": "Gembersiroop"
+      "amount": 100,
+      "unit": "ml",
+      "name": "Gembersiroop",
+      "note": ""
     },
     {
       "amount": 150,
       "unit": "g",
       "name": "Rozijnen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 100,
       "unit": "g",
       "name": "Boter",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -69,9 +73,5 @@
     "Verhit boter in pan en bak de rozijnen hierin 1 min, afblussen met gembersiroop en water/maizena mengel.",
     "In ander pan knoflook met kerriepoeder fruiten, heel kort de spitskool erbij en dan de rozijnenmix erbij. Op hoog vuur blijven omscheppen om de kool te karamelliseren. Kidney bonen erbij en op laag vuur doorwarmen. Breng op smaak met zout en peper.",
     "Er blijft veel vocht over, probeer dat eens te binden met wat maizena...."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
