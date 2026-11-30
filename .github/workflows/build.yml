@@ -25,13 +25,13 @@ jobs:
           for f in content/recipes/*.json; do jq -S 'del(.slug)' "$f"; done | jq -s '.' > recipes.json
       - name: Ingredientenlijst bijwerken
         run: |
+          rm -f content/ingredienten/*.md
           mkdir -p content/ingredienten
           jq -r '.[].i[]?.name // empty' recipes.json | sort -u | while read -r n; do
             [ -z "$n" ] && continue
-            esc=$(printf '%s' "$n" | sed 's/"/\\"/g')
             slug=$(printf '%s' "$n" | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9]\+/-/g' -e 's/^-\+//' -e 's/-\+$//')
             [ -z "$slug" ] && continue
-            printf -- '---\nname: "%s"\n---\n' "$esc" > "content/ingredienten/$slug.md"
+            printf '{\n  "name": %s\n}\n' "$(printf '%s' "$n" | jq -R .)" > "content/ingredienten/$slug.json"
           done
           echo "Ingredienten: $(ls content/ingredienten | wc -l)"
       - name: Vastleggen
