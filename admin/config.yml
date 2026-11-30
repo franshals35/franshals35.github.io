@@ -7,6 +7,16 @@ site_url: https://franshals35.github.io
 media_folder: assets
 public_folder: /assets
 collections:
+  - name: ingredienten
+    label: Ingredienten
+    label_singular: Ingredient
+    folder: content/ingredienten
+    format: md
+    create: true
+    slug: "{{name}}"
+    identifier_field: name
+    fields:
+      - { label: Naam, name: name, widget: string }
   - name: recipes
     label: Recepten
     label_singular: Recept
@@ -35,7 +45,13 @@ collections:
         fields:
           - { label: Hoeveelheid, name: amount, widget: number, value_type: float, required: false }
           - { label: Eenheid, name: unit, widget: select, options: [g, kg, ml, l, el, tl, st, ""], required: false }
-          - { label: Naam, name: name, widget: string }
+          - label: Naam
+            name: name
+            widget: relation
+            collection: ingredienten
+            value_field: name
+            search_fields: [name]
+            display_fields: [name]
           - { label: Opmerking, name: note, widget: string, required: false }
       - label: Bereiding
         name: s
