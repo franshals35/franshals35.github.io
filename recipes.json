@@ -9245,55 +9245,55 @@
       {
         "amount": 1.2,
         "name": "Spitskool",
-        "note": null,
+        "note": "",
         "unit": "kg"
       },
       {
         "amount": 2,
         "name": "Kidney Bonen",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Kerriepoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
-        "amount": null,
-        "name": "dl",
-        "note": "Gembersiroop",
-        "unit": null
+        "amount": 100,
+        "name": "Gembersiroop",
+        "note": "",
+        "unit": "ml"
       },
       {
         "amount": 150,
         "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 100,
         "name": "Boter",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
