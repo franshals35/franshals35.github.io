@@ -56,9 +56,9 @@
       "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "dl",
+      "amount": 100,
+      "unit": "ml",
+      "name": "Appelsap",
       "note": "Appelsap"
     },
     {
