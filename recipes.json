@@ -11297,49 +11297,49 @@
       {
         "amount": 500,
         "name": "Wortels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 75,
         "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": null,
-        "name": "dl",
-        "note": "Appelsap",
-        "unit": null
+        "amount": 100,
+        "name": "Appelsap",
+        "note": "",
+        "unit": "ml"
       },
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 0.5,
         "name": "Ketoembar",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
