@@ -11,7 +11,7 @@ collections:
     label: Ingredienten
     label_singular: Ingredient
     folder: content/ingredienten
-    format: md
+    format: json
     create: true
     slug: "{{name}}"
     identifier_field: name
