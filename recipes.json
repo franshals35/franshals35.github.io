@@ -6374,10 +6374,10 @@
         "unit": "g"
       },
       {
-        "amount": null,
-        "name": "dl",
+        "amount": 100,
+        "name": "Appelsap",
         "note": "Appelsap",
-        "unit": null
+        "unit": "ml"
       },
       {
         "amount": 1,
