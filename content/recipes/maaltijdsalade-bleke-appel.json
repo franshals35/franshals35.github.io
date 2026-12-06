@@ -1,19 +1,25 @@
 {
   "t": "Maaltijdsalade Bleke Appel",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [
+    "Enter text here."
+  ],
   "i": [
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Bleekselderij"
+      "amount": 0.5,
+      "unit": "st",
+      "name": "Bleekselderij",
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Appels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 90,
@@ -49,40 +55,34 @@
       "amount": 35,
       "unit": "g",
       "name": "Pijnboompitten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Yoghurt",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Mayonaise",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "tl",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "tl",
       "name": "Kerriepoeder",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Alles bij elkaar!"
-  ],
-  "n": [
-    "Enter text here."
-  ],
-  "g": [
-    "vega"
   ]
 }
