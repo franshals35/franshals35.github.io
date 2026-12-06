@@ -1,7 +1,11 @@
 {
   "t": "Gourmetten",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 1,
@@ -13,7 +17,7 @@
       "amount": 200,
       "unit": "g",
       "name": "Gehakt, half-om-half",
-      "note": null
+      "note": ""
     },
     {
       "amount": 150,
@@ -25,19 +29,19 @@
       "amount": 5,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Saucijs",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Paprika",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -55,19 +59,19 @@
       "amount": 1,
       "unit": "st",
       "name": "Kruidenboter",
-      "note": null
+      "note": "(ook in dit receptenboek)"
     },
     {
       "amount": 400,
       "unit": "g",
       "name": "Champignons",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Kippedijen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 200,
@@ -79,25 +83,25 @@
       "amount": 400,
       "unit": "g",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -113,10 +117,6 @@
     "Snij ook de: saucijs, paprika, ui, komkommer en de champignons.",
     "Serveren met wijn, peper en zout.",
     "Andere tips: pannenkoeken beslag.",
-    "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
+    "Kruidenboter kun je ook zelf maken (ook in dit receptenboek)."
   ]
 }
