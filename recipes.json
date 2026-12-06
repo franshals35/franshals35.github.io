@@ -294,39 +294,39 @@
         "unit": "st"
       },
       {
-        "amount": null,
-        "name": "-",
-        "note": "Stokbrood",
-        "unit": null
+        "amount": 1,
+        "name": "Stokbrood",
+        "note": "",
+        "unit": "st"
       },
       {
-        "amount": null,
-        "name": "-",
-        "note": "Saus",
-        "unit": null
+        "amount": 2,
+        "name": "Saus",
+        "note": "",
+        "unit": "st"
       },
       {
         "amount": 1,
         "name": "Komkommer",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Paprika",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
-        "amount": null,
-        "name": "-",
-        "note": "Mozzerela",
-        "unit": null
+        "amount": 220,
+        "name": "Mozzerela",
+        "note": "",
+        "unit": "g"
       },
       {
         "amount": 1,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       }
     ],
@@ -334,7 +334,7 @@
     "s": [
       "Stokbrood, cocktail, satesaus, mayo",
       "4 unox/Jumbo Hamburgers (dubbeldekkers)",
-      "10 kleine Knakworst",
+      "10 Kleine Knakworst",
       "Paprika's in 3 kommetjes snijden en vullen met mozzerella",
       "Courgette in plakken van 1 cm snijden en insmeren met zout/peper/olie (en andere kruiden)",
       "1,5 portie kruidenboter maken (75 gram, 1,25 tl poeder)",
