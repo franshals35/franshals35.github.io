@@ -5004,15 +5004,15 @@
     ],
     "i": [
       {
-        "amount": null,
-        "name": "-",
-        "note": "Bleekselderij",
-        "unit": null
+        "amount": 0.5,
+        "name": "Bleekselderij",
+        "note": "",
+        "unit": "st"
       },
       {
         "amount": 3,
         "name": "Appels",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -5048,31 +5048,31 @@
       {
         "amount": 35,
         "name": "Pijnboompitten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 2,
         "name": "Yoghurt",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Mayonaise",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 2,
         "name": "Kerriepoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
