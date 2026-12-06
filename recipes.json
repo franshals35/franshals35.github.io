@@ -10979,7 +10979,7 @@
       {
         "amount": 0.5,
         "name": "Knolselderij",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -10997,13 +10997,13 @@
       {
         "amount": 1,
         "name": "Appels",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 100,
         "name": "Linzen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -11015,25 +11015,25 @@
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 0.5,
         "name": "Honing",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -11045,13 +11045,13 @@
       {
         "amount": 1,
         "name": "Kruidenboter",
-        "note": null,
+        "note": "(ook in dit receptenboek)",
         "unit": "st"
       },
       {
         "amount": 4,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": "el"
       }
     ],
@@ -11065,7 +11065,7 @@
       "Doe alles bij elkaar in een grote kom.",
       "Maak met de helft van het sap van zilveruitjes een dressing met daarbij 4 el olie, 1 el mosterd, 1/2 el honing, zout en peper.",
       "Alles goed doorscheppen en af laten koelen.",
-      "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder."
+      "Kruidenboter kun je ook zelf maken (ook in dit receptenboek)."
     ],
     "t": "Wintersalade"
   },
