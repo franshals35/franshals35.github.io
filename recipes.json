@@ -11229,13 +11229,13 @@
       {
         "amount": 100,
         "name": "Spekreepjes",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 800,
         "name": "Broccoli",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -11247,13 +11247,13 @@
       {
         "amount": 0.125,
         "name": "Chili poeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -11271,13 +11271,13 @@
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Soepstengels",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -11289,20 +11289,20 @@
       {
         "amount": null,
         "name": "Kruidenboter",
-        "note": null,
+        "note": "(ook in dit receptenboek)",
         "unit": null
       },
       {
         "amount": 0.5,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "l"
       }
     ],
     "n": [],
     "s": [
       "Ui snipperen, en fruiten met chilipoeder. Knoflook erbij persen. Bonen met saus en 0.5 l water toevoegen met verkruimeld bouillonblokje. 10 minuten zachtjes laten koken. Broccoli in kleine roosjes snijden en beetgaar koken (5 min). Spekjes uitbakken in koekenpan met de peper. Bonenmengsel pureren met staafmixer, en broccoli toevoegen. Aanvullen tot 3,4 liter soep. Soep in de borden scheppen en spekjes erin strooien. Eventueel serveren met (stok-)brood.",
-      "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder."
+      "Kruidenboter kun je ook zelf maken (ook in dit receptenboek)."
     ],
     "t": "Witte bonensoep"
   },
