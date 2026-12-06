@@ -10006,7 +10006,7 @@
       {
         "amount": 1,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -10018,7 +10018,7 @@
       {
         "amount": 300,
         "name": "Gehakt, half-om-half",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -10030,31 +10030,31 @@
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Stokbrood",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 200,
         "name": "Huzarensalade",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Soepstengels",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -10066,25 +10066,25 @@
       {
         "amount": null,
         "name": "Kruidenboter",
-        "note": null,
+        "note": "(ook in dit receptenboek)",
         "unit": null
       },
       {
         "amount": 2.2,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
         "amount": 1,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       }
     ],
@@ -10095,7 +10095,7 @@
       "Als het kookt, de in stukjes gesneden courgette toevoegen en 10 min laten koken.",
       "Aanvullen tot 3,4 liter soep.",
       "Serveren met stokbrood, huzarensalade en soepstengels.",
-      "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder."
+      "Kruidenboter kun je ook zelf maken (ook in dit receptenboek)."
     ],
     "t": "Tomatensoep"
   },
