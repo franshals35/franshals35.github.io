@@ -3171,7 +3171,7 @@
       {
         "amount": 600,
         "name": "Soepgroenten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -3183,13 +3183,13 @@
       {
         "amount": 300,
         "name": "Gehakt, half-om-half",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Stokbrood",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -3201,25 +3201,25 @@
       {
         "amount": null,
         "name": "Vermicelli",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Kruidenboter",
-        "note": null,
+        "note": "(ook in dit receptenboek)",
         "unit": null
       },
       {
         "amount": 1,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2.7,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "l"
       }
     ],
@@ -3227,7 +3227,7 @@
     "s": [
       "Gehakt aanmaken met 1/4 theelepel kruidnagelpoeder, zout peper en nootmuskaat, en maak er kleine soepballetjes van maken.",
       "Water met soeppakje aan de kook brengen. Groenten toevoegen en op nieuw aan de kook brengen. Gehaktballetjes erbij en 10 min laten koken. Na 6 min 2 handjes vermicelli erbij.",
-      "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder.",
+      "Kruidenboter kun je ook zelf maken (ook in dit receptenboek).",
       "Dit wordt 3.3 L soep."
     ],
     "t": "Groentesoep"
