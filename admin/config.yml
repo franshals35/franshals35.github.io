@@ -24,6 +24,8 @@ collections:
     format: json
     create: true
     slug: "{{slug}}"
+    identifier_field: t
+    summary: "{{t}}"
     fields:
       - { label: Titel, name: t, widget: string }
       - { label: Soort, name: c, widget: select, options: [maaltijd, gebak], default: maaltijd }
