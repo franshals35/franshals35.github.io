@@ -3,6 +3,26 @@
     "b": 5,
     "c": "maaltijd",
     "g": [
+      "salade"
+    ],
+    "i": [
+      {
+        "amount": 100,
+        "name": "Boter",
+        "note": "Bijvoorbeeld gewone margarine",
+        "unit": "g"
+      }
+    ],
+    "n": [],
+    "s": [
+      "Kruidenboter kun je ook zelf maken met 100 gram boter en 1,5 tl kruidenboterpoeder.\nDit is genoeg voor twee kleine afbakstokbroden van de Jumbo als je lekker dik wil smeren."
+    ],
+    "t": "Kruidenboter"
+  },
+  {
+    "b": 5,
+    "c": "maaltijd",
+    "g": [
       "vlees"
     ],
     "i": [
