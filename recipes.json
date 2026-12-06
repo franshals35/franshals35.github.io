@@ -4930,13 +4930,13 @@
       {
         "amount": 250,
         "name": "Kerstomaatjes",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Komkommer",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -4966,28 +4966,28 @@
       {
         "amount": 3,
         "name": "Augurk",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Mayonaise",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [],
     "s": [
-      "Maak 3 wraps met elk:",
+      "Maak 3 wraps met elk",
       "bestrijk met 1/3 roomkaas",
       "1 ei in plakjes",
       "3 kerstomaatje door de helft",
       "1 augurk in lange plakjes",
       "2 blaadjes sla",
       "vouwen/rollen en doormidden snijden",
-      "Maak nogmaals 3 wraps met elk:",
-      "Tonijn",
-      "Mayo erop",
+      "Maak nogmaals 3 wraps met elk",
+      "tonijn",
+      "mayo erop",
       "1 theelepel zeer fijn gesnipperd ui",
       "4 plakjes komkommer",
       "3 kerstomaatje door de helft",
