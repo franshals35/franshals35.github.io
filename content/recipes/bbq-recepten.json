@@ -1,7 +1,11 @@
 {
   "t": "BBQ recepten",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 4,
@@ -16,54 +20,50 @@
       "note": "kleine"
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Stokbrood"
+      "amount": 1,
+      "unit": "st",
+      "name": "Stokbrood",
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Saus"
+      "amount": 2,
+      "unit": "st",
+      "name": "Saus",
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Komkommer",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Paprika",
-      "note": null
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Mozzerela"
+      "amount": 220,
+      "unit": "g",
+      "name": "Mozzerela",
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Courgette",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Stokbrood, cocktail, satesaus, mayo",
     "4 unox/Jumbo Hamburgers (dubbeldekkers)",
-    "10 kleine Knakworst",
+    "10 Kleine Knakworst",
     "Paprika's in 3 kommetjes snijden en vullen met mozzerella",
     "Courgette in plakken van 1 cm snijden en insmeren met zout/peper/olie (en andere kruiden)",
     "1,5 portie kruidenboter maken (75 gram, 1,25 tl poeder)",
     "Serveren met griekse salade.",
     "14 spiesjes halen bij de slager. (4 gamba, 3 speklap op stok, 4 worstjes, 3 andere)"
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
