@@ -1,13 +1,17 @@
 {
   "t": "Wintersalade",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 0.5,
       "unit": "st",
       "name": "Knolselderij",
-      "note": null
+      "note": ""
     },
     {
       "amount": 300,
@@ -25,13 +29,13 @@
       "amount": 1,
       "unit": "st",
       "name": "Appels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 100,
       "unit": "g",
       "name": "Linzen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -43,25 +47,25 @@
       "amount": 1,
       "unit": "el",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "el",
       "name": "Honing",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -73,13 +77,13 @@
       "amount": 1,
       "unit": "st",
       "name": "Kruidenboter",
-      "note": null
+      "note": "(ook in dit receptenboek)"
     },
     {
       "amount": 4,
       "unit": "el",
       "name": "Olie",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -91,10 +95,6 @@
     "Doe alles bij elkaar in een grote kom.",
     "Maak met de helft van het sap van zilveruitjes een dressing met daarbij 4 el olie, 1 el mosterd, 1/2 el honing, zout en peper.",
     "Alles goed doorscheppen en af laten koelen.",
-    "Kruidenboter kun je ook zelf maken met 50 gram boter en 3/4 tl kruidenboterpoeder."
-  ],
-  "n": [],
-  "g": [
-    "vega"
+    "Kruidenboter kun je ook zelf maken (ook in dit receptenboek)."
   ]
 }
