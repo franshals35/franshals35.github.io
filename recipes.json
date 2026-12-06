@@ -5218,7 +5218,7 @@
       {
         "amount": 1,
         "name": "Hele kip",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -5230,19 +5230,19 @@
       {
         "amount": 300,
         "name": "Soepgroenten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": null,
         "name": "Stokbrood",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Kruidenboter",
-        "note": null,
+        "note": "(ook in dit receptenboek)",
         "unit": null
       },
       {
