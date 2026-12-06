@@ -356,6 +356,7 @@ function renderList() {
     (!q || norm(r.t).includes(q)) &&
     (!qi || r.i.some(i => i.name && norm(i.name).includes(qi)))
   );
+  items.sort((a, b) => (CAT(a) === 'maaltijd' ? 0 : 1) - (CAT(b) === 'maaltijd' ? 0 : 1) || a.t.localeCompare(b.t, 'nl'));
   app.innerHTML = `
     <div class="controls">
       <input class="search" id="q" type="search" placeholder="Zoek een recept\u2026" value="${state.q.replace(/"/g,'&quot;')}" />
