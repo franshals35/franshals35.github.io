@@ -1,13 +1,19 @@
 {
   "t": "Melle's Kippensoep",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [
+    "Melle Smedes (vader van Finn)"
+  ],
   "i": [
     {
       "amount": 1,
       "unit": "st",
       "name": "Hele kip",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -19,19 +25,19 @@
       "amount": 300,
       "unit": "g",
       "name": "Soepgroenten",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Stokbrood",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Kruidenboter",
-      "note": null
+      "note": "(ook in dit receptenboek)"
     },
     {
       "amount": 3,
@@ -48,11 +54,5 @@
   ],
   "s": [
     "Kip in de grote pan, 2,7 L water toevoegen, met kruidenbuideltjes 1,5 uur laten koken. Dan de buideltjes eruit. Kip eruit en het vlees eraf halen (elk botje verwijderen!) Kip stukken fijner snijden en terug in de pan. bouillonblokjes en groente erbij, 5 min koken, vermicelli erbij, weer 5 min koken, klaar! = 2x 1,7 L"
-  ],
-  "n": [
-    "Melle Smedes (vader van Finn)"
-  ],
-  "g": [
-    "vlees"
   ]
 }
