@@ -103,8 +103,9 @@
   ul.ings li { padding: 6px 0; border-bottom: 1px dashed var(--line); display: flex; gap: 8px; }
   ul.ings .amt { min-width: 72px; font-weight: bold; color: var(--terra-dark); white-space: nowrap; }
   ul.ings .note { color: var(--muted); font-style: italic; font-size: 0.9em; }
-  ol.steps { margin: 0; padding-left: 20px; }
-  ol.steps li { margin-bottom: 10px; }
+  ul.steps { margin: 0; padding-left: 20px; }
+  ul.steps li { margin-bottom: 10px; }
+  ul.steps li::marker { font-size: 0.75em; color: var(--ink); }
   .stepsub { font-weight: bold; color: var(--terra-dark); margin: 16px 0 6px; }
   .printbtn {
     margin-top: 22px;
@@ -418,8 +419,8 @@ function renderRecipe() {
   const stepsHtml = r.s.map(line => {
     const t = line.trim();
     if (!t) return '';
-    if (t.startsWith('==')) return `</ol><div class="stepsub">${t.replace(/^=+\s*|\s*=+$/g, '')}</div><ol class="steps">`;
-    if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z0-9]/.test(t)) return `</ol><div class="stepsub">${t}</div><ol class="steps">`;
+    if (t.startsWith('==')) return `</ul><div class="stepsub">${t.replace(/^=+\s*|\s*=+$/g, '')}</div><ul class="steps">`;
+    if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `</ul><div class="stepsub">${t}</div><ul class="steps">`;
     return `<li>${t}</li>`;
   }).join('');
   app.innerHTML = `
@@ -447,7 +448,7 @@ function renderRecipe() {
         </div>
         <div class="steps">
           <h4>Bereiding</h4>
-          <ol class="steps">${stepsHtml}</ol>
+          <ul class="steps">${stepsHtml}</ul>
         </div>
       </div>
       <button class="printbtn" onclick="window.print()">&#128424; Print dit recept</button>
@@ -498,7 +499,7 @@ function exportWord() {
       const t = String(line).trim();
       if (!t) return '';
       if (t.startsWith('==')) return `<p class="sub">${esc(t.replace(/^=+\s*|\s*=+$/g, ''))}</p>`;
-      if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z0-9]/.test(t)) return `<p class="sub">${esc(t)}</p>`;
+      if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `<p class="sub">${esc(t)}</p>`;
       return `<p class="step">${esc(t)}</p>`;
     }).join('');
     return `<h2>${esc(r.t)}</h2>`
