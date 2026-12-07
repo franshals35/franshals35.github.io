@@ -11140,13 +11140,13 @@
       {
         "amount": 600,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 3,
         "name": "Witlof",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -11158,43 +11158,43 @@
       {
         "amount": 100,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 3,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 3,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Aromat",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
@@ -11205,15 +11205,15 @@
       "Bestrooi de ham met de kruidenmelange en wikkel het om en halve witlof stronk",
       "Leg de stronken in een beboterde ovenschaal",
       "Maak intussen de kaassaus klaar:",
-      "Verwarm wat boter (of 3 eetlepels olie)",
-      "Voeg 3 eetlepels bloem toe",
-      "Roeren tot het samenklontert",
+      "Verwarm wat boter (of 3 eetlepels olie).",
+      "Voeg 3 eetlepels bloem toe.",
+      "Roeren tot het samenklontert.",
       "Melk toevoegen tot een dikke saus ontstaat",
       "Kaas toevoegen en laten smelten (saus nu niet meer dunner maken!)",
-      "Peper en zout toevoegen",
+      "Peper en zout toevoegen.",
       "Schenk de saus over de witlof in de ovenschaal",
       "Doe de schaal 30 min. op 200°C in de oven",
-      "Serveren met aardappel puree"
+      "Serveren met aardappel puree."
     ],
     "t": "Witlof uit de Oven"
   },
