@@ -10113,73 +10113,73 @@
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 140,
         "name": "Tomaten puree",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 125,
         "name": "Crème Fraîche",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
+        "unit": "st"
+      },
+      {
+        "amount": 1,
+        "name": "Komkommer",
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
-        "name": "-",
-        "note": "Komkommer",
-        "unit": null
-      },
-      {
-        "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 425,
         "name": "Pasta",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
