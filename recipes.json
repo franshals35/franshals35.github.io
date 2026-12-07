@@ -8324,49 +8324,49 @@
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 4,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Turks Brood",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 6,
         "name": "Boterhammen",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 4,
         "name": "Paprikapoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 4,
         "name": "Komijn, gemalen",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -8386,7 +8386,7 @@
       "Laat alles voor ongeveer 45 minuten koken",
       "Hierna neem je een droge pan waarin je het komijnpoeder bakt totdat je het goed gaat ruiken",
       "Hier voeg je een theelepeltje boter aan toe en als deze is gesmolten de tomatenpuree",
-      "Laat dit geheel even pruttelen",
+      "Laat dit geheel even pruttelen.",
       "Zet ondertussen de oven aan op 180 graden en leg het Turks brood hierin voor zo'n 10 minuten (zelf even bijhouden, elke oven is anders).",
       "Doe de inhoud van het pannetje met de tomatenpuree bij de soep en pureer de soep met een staafmixer."
     ],
