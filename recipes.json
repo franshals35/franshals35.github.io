@@ -7046,13 +7046,13 @@
       {
         "amount": 1,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 250,
         "name": "Champignons",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -7082,13 +7082,13 @@
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -7100,19 +7100,19 @@
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -7124,11 +7124,11 @@
     ],
     "n": [],
     "s": [
-      "Totale tijd: 1h45min",
+      "Totale tijd: 1h45min.",
       "Pel ui in snij in kwarten, laagjes los maken. snij de groenten in grove stukken. Meng dit in een braadslee met wat olie, zout peper en oregano. Doe 50 min in de oven op 180 graden (halverwege omscheppen).",
       "Schuif de groenten naar het midden, vet de randen van de braadslee in met wat olie. Leg het bladerdeeg er bovenop, de randjes een beetje instoppen. Terug 30 min in de oven.",
       "Maak voorzichtig de randen los, en keer de pizza op een plank, besprenkel met balsamico. Scheur de basiliscum en mozzerella erover, de andere kaas aan 1 kant",
-      "Serveren met wortel salade"
+      "Serveren met wortel salade."
     ],
     "t": "Pizza-om"
   },
