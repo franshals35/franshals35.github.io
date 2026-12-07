@@ -62,10 +62,10 @@
       "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Stokbrood"
+      "amount": 1,
+      "unit": "st",
+      "name": "Stokbrood",
+      "note": ""
     },
     {
       "amount": null,
