@@ -7228,56 +7228,56 @@
       {
         "amount": 1200,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 2.5,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Makreel",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 3,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Nootmuskaat",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [],
     "s": [
       "Kook de aardappelen in 20 minuten gaar. Snijd en bak de prei samen met knoflook zachtjes in de wok. Maak de makreel schoon en snij in stukken, voeg bij de prei om op te warmen met zout, peper en nootmuskaat. Stamp de aardappelen tot een puree en schep de prei met makreel erdoor.",
-      "Serveer met mosterd"
+      "Serveer met mosterd."
     ],
     "t": "Prei makreel stamp"
   },
