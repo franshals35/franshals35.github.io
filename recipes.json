@@ -11535,7 +11535,7 @@
       {
         "amount": 200,
         "name": "Gehakt, half-om-half",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -11547,13 +11547,13 @@
       {
         "amount": 300,
         "name": "Zuurkool",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 800,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -11565,55 +11565,55 @@
       {
         "amount": null,
         "name": "Boter",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Nootmuskaat",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Kerriepoeder",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Paneermeel",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 4,
         "name": "Kruidnagels",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Laurierblaadjes",
-        "note": null,
+        "note": "",
         "unit": "st"
       }
     ],
@@ -11621,7 +11621,7 @@
     "s": [
       "Zuurkool 30 min stoven met 1/2 ui, 4 kruidnagels en 2 laurier bladen en een hand krenten (50 gram).",
       "Kook de aardappelen 20 min gaar en maak er een puree van met een klontje boter, wat zout, peper, nootmuskaat, kerrie en een scheutje melk.",
-      "Verwarm de oven voor op 200 °C",
+      "Verwarm de oven voor op 200 °C.",
       "Bak de spekjes uit en bewaar ze.",
       "Fruit de ui en bak het gehakt erbij rul (voeg eventueel wat vleeskruiden toe).",
       "Vet de ovenschaal in en verdeel eerst de zuurkool, dan het vlees, en dan de aardappelpuree in de schaal. Bestrooien met paneermeel en 5 kleine stukjes boter erop leggen.",
