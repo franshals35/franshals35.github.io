@@ -1,7 +1,11 @@
 {
   "t": "Tonijn pasta",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vis"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 2,
@@ -13,81 +17,77 @@
       "amount": 2,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 140,
       "unit": "g",
       "name": "Tomaten puree",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "ml",
       "name": "Crème Fraîche",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Basilicum",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Oregano",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Geraspte Kaas",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Komkommer"
+      "amount": 1,
+      "unit": "st",
+      "name": "Komkommer",
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Olie",
-      "note": null
+      "note": ""
     },
     {
       "amount": 425,
       "unit": "g",
       "name": "Pasta",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Snipper en fruit de ui en de knoflook in de olie. Voeg dan tomaten en tomaten puree toe en laat 10 min sudderen. Dan de losgehaalde en uitgelekte tonijn en de kruiden toe, 5 min doorwarmen, Creme fraiche toevoegen met basilicum en oregano, en klaar is Kees. Serveren met geraspte kaas.",
     "Kook de pasta volgens de gebruiksaanwijzing al dente."
-  ],
-  "n": [],
-  "g": [
-    "vis"
   ]
 }
