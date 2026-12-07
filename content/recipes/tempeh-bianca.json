@@ -1,71 +1,75 @@
 {
   "t": "Tempeh Bianca",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 200,
       "unit": "g",
       "name": "Tempeh",
-      "note": null
+      "note": ""
     },
     {
       "amount": 220,
       "unit": "g",
       "name": "Rijst",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Prei",
-      "note": null
+      "note": ""
     },
     {
       "amount": 600,
       "unit": "g",
       "name": "Sperziebonen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 75,
       "unit": "g",
       "name": "Cashewnoten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Ketjap Manis",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Sweet Chili sauce",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Citroen sap",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Olie",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Miso",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
-    "Bak de cashew noten lichtbruin",
+    "Bak de cashew noten lichtbruin.",
     "Kook de sperziebonen 10 min.",
     "Kook de rijst. Snij de prei in halve ringen.",
     "Snijd de tempeh in blokjes. Bak ze in ruim olie rustig bruin en krokant in 5-10 min.",
@@ -73,9 +77,5 @@
     "Verwijder een teveel aan olie, zet vuur laag, voeg de saus toe en wentel de blokjes er in om voor een minuutje.",
     "Voeg dan de prei toe en stoof dit 5 minuutjes.",
     "Daarna mengen met de sperziebonen."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
