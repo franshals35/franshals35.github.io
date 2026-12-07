@@ -9807,67 +9807,67 @@
       {
         "amount": 200,
         "name": "Tempeh",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 220,
         "name": "Rijst",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 600,
         "name": "Sperziebonen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 75,
         "name": "Cashewnoten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Ketjap Manis",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Sweet Chili sauce",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 1,
         "name": "Miso",
-        "note": null,
+        "note": "",
         "unit": "el"
       }
     ],
     "n": [],
     "s": [
-      "Bak de cashew noten lichtbruin",
+      "Bak de cashew noten lichtbruin.",
       "Kook de sperziebonen 10 min.",
       "Kook de rijst. Snij de prei in halve ringen.",
       "Snijd de tempeh in blokjes. Bak ze in ruim olie rustig bruin en krokant in 5-10 min.",
