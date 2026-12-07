@@ -9509,13 +9509,13 @@
       {
         "amount": 200,
         "name": "Rijst",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 375,
         "name": "Tofu",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -9527,61 +9527,61 @@
       {
         "amount": 1,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 4,
         "name": "Sweet Chili sauce",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 4,
         "name": "Sojasaus",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 3,
         "name": "Gembersiroop",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Azijn",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Maïzena",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Seroendeng",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [],
     "s": [
-      "Kook de rijst",
+      "Kook de rijst.",
       "Druk het vocht uit de tofu, en snij in blokjes",
       "Bak tofu op middelhoog vuur in 10 minuten goudbruin en krokant",
       "Snipper de courgette.",
