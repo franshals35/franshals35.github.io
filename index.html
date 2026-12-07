@@ -420,7 +420,7 @@ function renderRecipe() {
     const t = line.trim();
     if (!t) return '';
     if (t.startsWith('==')) return `</ul><div class="stepsub">${t.replace(/^=+\s*|\s*=+$/g, '')}</div><ul class="steps">`;
-    if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `</ul><div class="stepsub">${t}</div><ul class="steps">`;
+    if (t.length <= 15 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `</ul><div class="stepsub">${t}</div><ul class="steps">`;
     return `<li>${t}</li>`;
   }).join('');
   app.innerHTML = `
@@ -499,14 +499,14 @@ function exportWord() {
       const t = String(line).trim();
       if (!t) return '';
       if (t.startsWith('==')) return `<p class="sub">${esc(t.replace(/^=+\s*|\s*=+$/g, ''))}</p>`;
-      if (t.length <= 34 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `<p class="sub">${esc(t)}</p>`;
+      if (t.length <= 15 && !/[.!?]$/.test(t) && /^[A-Z]/.test(t) && !/^\d/.test(t)) return `<p class="sub">${esc(t)}</p>`;
       return `<p class="step">${esc(t)}</p>`;
     }).join('');
     return `<h2>${esc(r.t)}</h2>`
       + `<p class="meta">${r.c === 'gebak' ? 'Gebak' : 'Maaltijd'}${r.b ? ' voor ' + r.b + ' personen' : ''}</p>`
+      + (r.n && r.n.length ? `<p class="notes"><em>${esc(r.n.filter(x => !/Extracted image/.test(x)).join(' '))}</em></p>` : '')
       + `<ul>${ings}</ul>`
-      + steps
-      + (r.n && r.n.length ? `<p class="notes"><em>${esc(r.n.filter(x => !/Extracted image/.test(x)).join(' '))}</em></p>` : '');
+      + steps;
   };
   const body = sorted.map(recipeHtml).join('');
   const doc = `<!DOCTYPE html><html xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta charset="utf-8"><title>Receptenboek</title>
