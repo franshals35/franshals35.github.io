@@ -1,7 +1,11 @@
 {
   "t": "Pasta Amatriciana",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 250,
@@ -19,31 +23,31 @@
       "amount": 3,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
-      "amount": null,
-      "unit": null,
-      "name": "-",
-      "note": "Komkommer"
+      "amount": 1,
+      "unit": "st",
+      "name": "Komkommer",
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Basilicum",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Geraspte Kaas",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -55,13 +59,13 @@
       "amount": 1,
       "unit": "tl",
       "name": "Suiker",
-      "note": null
+      "note": ""
     },
     {
       "amount": 375,
       "unit": "g",
       "name": "Pasta",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -69,9 +73,5 @@
     "Tomaten, suiker, basilicum en Worcester Sauce toevoegen en 20 min sudderen.",
     "Pasta koken afgieten, en goed mengen met de saus.",
     "Serveren met geraspte kaas."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
