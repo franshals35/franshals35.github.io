@@ -1,13 +1,17 @@
 {
   "t": "Pasta Haring",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vis"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 300,
       "unit": "g",
       "name": "Haring, gerookt",
-      "note": null
+      "note": ""
     },
     {
       "amount": 425,
@@ -31,38 +35,34 @@
       "amount": 125,
       "unit": "ml",
       "name": "Crème Fraîche",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "tl",
       "name": "Oregano",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Snipper de ui, knoflook en paprika.",
-    "Kook de pasta",
+    "Kook de pasta.",
     "Fruit de ui, de knoflook en de paprika.",
     "Voeg de doperwten toe en laat goed doorwarmen.",
     "Haal het vel van de haring, en snij in stukken.",
     "Laatste 5 min de oregano, haring en creme fraiche toevoegen.",
     "Peper naar smaak."
-  ],
-  "n": [],
-  "g": [
-    "vis"
   ]
 }
