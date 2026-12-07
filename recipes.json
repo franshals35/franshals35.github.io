@@ -6501,7 +6501,7 @@
       {
         "amount": 300,
         "name": "Haring, gerookt",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -6525,32 +6525,32 @@
       {
         "amount": 125,
         "name": "Crème Fraîche",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
     "n": [],
     "s": [
       "Snipper de ui, knoflook en paprika.",
-      "Kook de pasta",
+      "Kook de pasta.",
       "Fruit de ui, de knoflook en de paprika.",
       "Voeg de doperwten toe en laat goed doorwarmen.",
       "Haal het vel van de haring, en snij in stukken.",
