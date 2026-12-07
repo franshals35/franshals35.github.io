@@ -6121,31 +6121,31 @@
       {
         "amount": 3,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
+        "unit": "st"
+      },
+      {
+        "amount": 1,
+        "name": "Komkommer",
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
-        "name": "-",
-        "note": "Komkommer",
-        "unit": null
-      },
-      {
-        "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -6157,13 +6157,13 @@
       {
         "amount": 1,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 375,
         "name": "Pasta",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
