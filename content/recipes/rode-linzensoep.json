@@ -1,7 +1,11 @@
 {
   "t": "Rode Linzensoep",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 275,
@@ -19,49 +23,49 @@
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 4,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Bouillonblokje",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Turks Brood",
-      "note": null
+      "note": ""
     },
     {
       "amount": 6,
       "unit": "st",
       "name": "Boterhammen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 4,
       "unit": "tl",
       "name": "Paprikapoeder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 4,
       "unit": "tl",
       "name": "Komijn, gemalen",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": 140,
@@ -79,12 +83,8 @@
     "Laat alles voor ongeveer 45 minuten koken",
     "Hierna neem je een droge pan waarin je het komijnpoeder bakt totdat je het goed gaat ruiken",
     "Hier voeg je een theelepeltje boter aan toe en als deze is gesmolten de tomatenpuree",
-    "Laat dit geheel even pruttelen",
+    "Laat dit geheel even pruttelen.",
     "Zet ondertussen de oven aan op 180 graden en leg het Turks brood hierin voor zo'n 10 minuten (zelf even bijhouden, elke oven is anders).",
     "Doe de inhoud van het pannetje met de tomatenpuree bij de soep en pureer de soep met een staafmixer."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
