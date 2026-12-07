@@ -11279,10 +11279,10 @@
         "unit": null
       },
       {
-        "amount": null,
-        "name": "-",
-        "note": "Stokbrood",
-        "unit": null
+        "amount": 1,
+        "name": "Stokbrood",
+        "note": "",
+        "unit": "st"
       },
       {
         "amount": null,
