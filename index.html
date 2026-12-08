@@ -161,6 +161,33 @@
   ul.shoplist .note { color: var(--muted); font-style: italic; font-size: 0.9em; }
   ul.shoplist input[type="checkbox"] { accent-color: var(--terra); }
   .shopbtns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .card { position: relative; }
+  .addpl { position: absolute; top: 10px; right: 10px; z-index: 2; border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 18px; width: 30px; height: 30px; font-size: 1.05rem; line-height: 1; cursor: pointer; }
+  .addpl:hover { color: var(--terra-dark); border-color: var(--terra); }
+  .addpl.on { background: var(--green); border-color: var(--green); color: #fff; }
+  .catcount { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; background: var(--terra-light); border-radius: 12px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.9rem; }
+  .catcount .cc b { color: var(--terra-dark); }
+  .catcount .start { margin-left: auto; }
+  .catcount input[type="date"] { font: inherit; font-size: 0.85rem; border: 1px solid var(--line); border-radius: 8px; padding: 3px 6px; background: var(--card); color: var(--ink); }
+  .plan-wrap { display: grid; grid-template-columns: minmax(280px, 1fr) 2fr; gap: 18px; align-items: start; margin-bottom: 26px; }
+  @media (max-width: 880px) { .plan-wrap { grid-template-columns: 1fr; } }
+  .colh { margin: 0 0 8px; color: var(--terra-dark); }
+  ul.short { list-style: none; margin: 0; padding: 0; }
+  ul.short li { display: flex; align-items: center; gap: 7px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; cursor: grab; }
+  ul.short li:active { cursor: grabbing; }
+  ul.short .drag { color: var(--muted); cursor: grab; }
+  ul.short .stitle { flex: 1; cursor: pointer; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  ul.short .stitle:hover { color: var(--terra-dark); text-decoration: underline; }
+  ul.short select { max-width: 160px; font: inherit; font-size: 0.78rem; border: 1px solid var(--line); border-radius: 8px; padding: 3px; background: var(--card); color: var(--ink); }
+  .placed { font-size: 0.72rem; color: var(--green); white-space: nowrap; }
+  .xbtn { border: none; background: none; color: var(--muted); font-size: 1.05rem; cursor: pointer; padding: 0 2px; line-height: 1; }
+  .xbtn:hover { color: var(--terra-dark); }
+  .day.over { border-color: var(--green); background: #eef3ea; }
+  .dayitem { display: flex; align-items: center; justify-content: space-between; gap: 6px; background: var(--terra-light); border-radius: 8px; padding: 5px 8px; margin-top: 6px; font-size: 0.9rem; }
+  .dayitem .dtitle { cursor: pointer; min-width: 0; }
+  .dayitem .dtitle:hover { color: var(--terra-dark); text-decoration: underline; }
+  .emptyday { color: var(--muted); font-style: italic; font-size: 0.8rem; margin-top: 6px; }
+  .day h3 small { color: var(--muted); font-weight: normal; font-size: 0.75em; }
   @media print {
     header.site, .controls, .back, .portions, .printbtn, footer.site, .count, .planner-grid, .shopbtns { display: none !important; }
     body { background: #fff; }
@@ -187,12 +214,25 @@ let RECIPES = [{"t":"Appeltaart","b":4,"c":"gebak","i":[{"amount":105,"unit":"g"
 // ---- weekplanner & boodschappenlijst ----
 
 const app = document.getElementById('app');
-let state = { view: 'list', cat: 'all', g: 'all', q: '', qi: '', slug: null, factor: 1, planner: null };
+let state = { view: 'list', cat: 'all', g: 'all', q: '', qi: '', slug: null, factor: 1, planner: null, short: null, start: '' };
 const DAYS = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
 function loadPlanner() {
-  try { return JSON.parse(localStorage.getItem('weekplanner') || '{}'); } catch (e) { return {}; }
+  try { return JSON.parse(localStorage.getItem('weekplanner-v2') || 'null') || legacyPlan(); } catch (e) { return legacyPlan(); }
 }
-function savePlanner() { try { localStorage.setItem('weekplanner', JSON.stringify(state.planner)); } catch (e) {} }
+function legacyPlan() {
+  const old = (() => { try { return JSON.parse(localStorage.getItem('weekplanner') || '{}'); } catch (e) { return {}; } })();
+  const names = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
+  const out = {};
+  Object.keys(old).forEach(d => { const i = names.indexOf(d); if (i >= 0 && old[d]) out[i] = [old[d]]; });
+  return out;
+}
+function savePlanner() { try { localStorage.setItem('weekplanner-v2', JSON.stringify(state.planner)); } catch (e) {} }
+function loadShort() {
+  try { return new Set(JSON.parse(localStorage.getItem('planner-shortlist') || '[]')); } catch (e) { return new Set(); }
+}
+function saveShort() { try { localStorage.setItem('planner-shortlist', JSON.stringify([...state.short])); } catch (e) {} }
+function loadStart() { try { return localStorage.getItem('planner-start') || ''; } catch (e) { return ''; } }
+function saveStart() { try { localStorage.setItem('planner-start', state.start); } catch (e) {} }
 function loadPlannerP() {
   try { return JSON.parse(localStorage.getItem('planner-pers') || '{}'); } catch (e) { return {}; }
 }
@@ -202,13 +242,16 @@ function loadDone() {
 }
 function saveDone(done) { try { localStorage.setItem('boodschappen-done', JSON.stringify([...done])); } catch (e) {} }
 if (!state.planner) state.planner = loadPlanner();
+if (!state.short) state.short = loadShort();
+if (!state.start) state.start = loadStart();
 if (!state.plannerP) state.plannerP = loadPlannerP();
 
 function buildShoppingList() {
   const byKey = new Map();
   const noAmt = new Map();
-  DAYS.forEach(day => {
-    const slug = state.planner[day];
+  [0,1,2,3,4,5,6].forEach(day => {
+    const slugs = state.planner[day] || [];
+    slugs.forEach(slug => {
     if (!slug || !bySlug[slug]) return;
     const r = bySlug[slug];
     const pers = (state.plannerP && state.plannerP[day]) || 5;
@@ -224,6 +267,7 @@ function buildShoppingList() {
       if (byKey.has(key)) byKey.get(key).num += num;
       else byKey.set(key, { num, unit, name, note: g.note });
     });
+    });
   });
   const items = [...byKey.values()].map(it => ({
     label: scaleAmount(it.num, it.unit, 1), name: it.name, note: it.note, key: 'a|' + it.name.toLowerCase() + '|' + it.unit
@@ -233,32 +277,62 @@ function buildShoppingList() {
 }
 
 function renderPlanner() {
+  const WD = ['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+  const MN = ['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+  const startStr = state.start || new Date().toISOString().slice(0,10);
+  const start = new Date(startStr + 'T12:00:00');
+  const dayLabel = i => { const d = new Date(start.getTime() + i * 86400000); return { wd: WD[d.getDay()], dm: d.getDate() + ' ' + MN[d.getMonth()] }; };
+  const cnt = { vlees: 0, vis: 0, vega: 0, gebak: 0 };
+  state.short.forEach(sl => { const r = bySlug[sl]; if (!r) return; if (CAT(r) === 'gebak') cnt.gebak++; else ['vlees','vis','vega'].forEach(t => { if ((r.g || []).includes(t)) cnt[t]++; }); });
+  const placedDays = sl => Object.keys(state.planner).filter(d => (state.planner[d] || []).includes(sl));
+  const assign = (sl, i) => { Object.keys(state.planner).forEach(d => { state.planner[d] = (state.planner[d] || []).filter(x => x !== sl); if (!state.planner[d].length) delete state.planner[d]; }); if (i != null) { state.planner[i] = state.planner[i] || []; state.planner[i].push(sl); } savePlanner(); renderPlanner(); };
   let items = [];
   try { items = buildShoppingList(); } catch (e) { items = []; }
   const done = loadDone();
   app.innerHTML = `
     <h2 style="font-weight:normal;color:var(--terra-dark);margin:4px 0 14px;">Weekplanner</h2>
-    <div class="planner-grid">
-      ${DAYS.map(day => {
-        const slug = state.planner[day];
-        const r = slug && bySlug[slug];
-        const pers = (state.plannerP && state.plannerP[day]) || 5;
-        return `
-        <div class="day">
-          <h3>${day}</h3>
-          <select data-day="${day}">
-            <option value="">&ndash; kies een recept &ndash;</option>
-            <optgroup label="Maaltijden">
-              ${RECIPES.filter(x => CAT(x) === 'maaltijd').map(x => `<option value="${x.slug}" ${slug===x.slug?'selected':''}>${x.t}</option>`).join('')}
-            </optgroup>
-            <optgroup label="Gebak">
-              ${RECIPES.filter(x => CAT(x) === 'gebak').map(x => `<option value="${x.slug}" ${slug===x.slug?'selected':''}>${x.t}</option>`).join('')}
-            </optgroup>
-          </select>
-          ${r ? `<div class="planned">${r.t}${r.b ? ` (${pers} pers.)` : ''}</div>` : ''}
-          ${r && r.b ? `<div class="daybtns"><span class="lbl">personen:</span>${[2,3,4,5,6].map(p => `<button class="pbtn sm ${pers===p?'active':''}" data-day="${day}" data-p="${p}">${p}</button>`).join('')}</div>` : ''}
-        </div>`;
-      }).join('')}
+    <div class="catcount">
+      <span class="cc">Vlees: <b>${cnt.vlees}</b></span>
+      <span class="cc">Vis: <b>${cnt.vis}</b></span>
+      <span class="cc">Vega: <b>${cnt.vega}</b></span>
+      <span class="cc">Gebak: <b>${cnt.gebak}</b></span>
+      <span class="cc start">Week begint op: <input type="date" id="start-date" value="${startStr}" /></span>
+    </div>
+    <div class="plan-wrap">
+      <div class="plan-left">
+        <h3 class="colh">Shortlist</h3>
+        ${state.short.size ? `
+        <ul class="short">
+          ${[...state.short].map(sl => { const r = bySlug[sl]; if (!r) return ''; const pds = placedDays(sl); return `
+          <li draggable="true" data-slug="${sl}">
+            <span class="drag" title="Sleep naar een dag">&#8942;&#8942;</span>
+            <span class="stitle" data-open="${sl}">${r.t}</span>
+            ${pds.length ? `<span class="placed">${pds.map(d => dayLabel(+d).wd.slice(0,2)).join(', ')}</span>` : ''}
+            <select data-sel="${sl}">
+              <option value="">&ndash; plaats op &ndash;</option>
+              ${[0,1,2,3,4,5,6].map(i => `<option value="${i}">${dayLabel(i).wd} ${dayLabel(i).dm}</option>`).join('')}
+            </select>
+            <button class="xbtn" data-xshort="${sl}" title="Van shortlist">&times;</button>
+          </li>`; }).join('')}
+        </ul>` : '<p style="color:var(--muted);font-style:italic;">Nog leeg. Klik op het + knopje bij een recept op de receptenpagina.</p>'}
+      </div>
+      <div class="plan-right">
+        <h3 class="colh">Weekoverzicht</h3>
+        <div class="planner-grid">
+          ${[0,1,2,3,4,5,6].map(i => {
+            const slugs = state.planner[i] || [];
+            const lbl = dayLabel(i);
+            const anyMeal = slugs.some(s => bySlug[s] && CAT(bySlug[s]) === 'maaltijd');
+            const pers = (state.plannerP && state.plannerP[i]) || 5;
+            return `
+          <div class="day dropzone" data-day="${i}">
+            <h3>${lbl.wd} <small>${lbl.dm}</small></h3>
+            ${slugs.length ? slugs.map(s => { const r = bySlug[s]; return r ? `
+            <div class="dayitem"><span class="dtitle" data-open="${s}">${r.t}</span><button class="xbtn" data-xday="${i}" data-slug="${s}" title="Van deze dag">&times;</button></div>` : ''; }).join('') : '<div class="emptyday">sleep een recept hierheen</div>'}
+            ${anyMeal ? `<div class="daybtns"><span class="lbl">personen:</span>${[2,3,4,5,6].map(p => `<button class="pbtn sm ${pers===p?'active':''}" data-day="${i}" data-p="${p}">${p}</button>`).join('')}</div>` : ''}
+          </div>`; }).join('')}
+        </div>
+      </div>
     </div>
     <section class="shop" id="printable">
       <h2>Boodschappenlijst</h2>
@@ -271,22 +345,28 @@ function renderPlanner() {
             <span class="amt">${it.label}</span>
             <span class="txt">${it.name}${it.note ? ` <span class="note">(${it.note})</span>` : ''}</span>
           </li>`).join('')}
-      </ul>` : '<p style="color:var(--muted);font-style:italic;">Kies eerst recepten in de planner hierboven.</p>'}
+      </ul>` : '<p style="color:var(--muted);font-style:italic;">Plaats eerst recepten in de week.</p>'}
       <div class="shopbtns">
         <button class="printbtn" onclick="window.print()">&#128424; Print boodschappenlijst</button>
         <button class="printbtn" id="clear-done">&#10003; Vinkjes wissen</button>
         <button class="printbtn" id="clear-planner">Week leegmaken</button>
+        <button class="printbtn" id="clear-short">Shortlist leegmaken</button>
       </div>
     </section>`;
-  app.querySelectorAll('.day select').forEach(sel => sel.addEventListener('change', () => {
-    const d = sel.dataset.day;
-    if (sel.value) state.planner[d] = sel.value; else delete state.planner[d];
-    savePlanner(); renderPlanner();
-  }));
-  app.querySelectorAll('.daybtns .pbtn').forEach(b => b.addEventListener('click', () => {
-    state.plannerP[b.dataset.day] = parseInt(b.dataset.p, 10);
-    savePlannerP(); renderPlanner();
-  }));
+  const openRecipe = sl => { state.view = 'recipe'; state.slug = sl; state.factor = 1; location.hash = sl; window.scrollTo(0, 0); render(); };
+  app.querySelectorAll('.short li').forEach(li => li.addEventListener('dragstart', e => { e.dataTransfer.setData('text/plain', li.dataset.slug); }));
+  app.querySelectorAll('.dropzone').forEach(dz => {
+    dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('over'); });
+    dz.addEventListener('dragleave', () => dz.classList.remove('over'));
+    dz.addEventListener('drop', e => { e.preventDefault(); dz.classList.remove('over'); const sl = e.dataTransfer.getData('text/plain'); if (sl && bySlug[sl]) assign(sl, +dz.dataset.day); });
+  });
+  app.querySelectorAll('[data-sel]').forEach(sel => sel.addEventListener('change', () => { const v = sel.value; sel.value = ''; if (v !== '') assign(sel.dataset.sel, +v); }));
+  app.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => openRecipe(el.dataset.open)));
+  app.querySelectorAll('[data-xshort]').forEach(b => b.addEventListener('click', () => { state.short.delete(b.dataset.xshort); [...Object.keys(state.planner)].forEach(d => { state.planner[d] = (state.planner[d] || []).filter(x => x !== b.dataset.xshort); if (!state.planner[d].length) delete state.planner[d]; }); saveShort(); savePlanner(); renderPlanner(); }));
+  app.querySelectorAll('[data-xday]').forEach(b => b.addEventListener('click', () => { const d = b.dataset.xday; state.planner[d] = (state.planner[d] || []).filter(x => x !== b.dataset.slug); if (!state.planner[d].length) delete state.planner[d]; savePlanner(); renderPlanner(); }));
+  app.querySelectorAll('.daybtns .pbtn').forEach(b => b.addEventListener('click', () => { state.plannerP[b.dataset.day] = parseInt(b.dataset.p, 10); savePlannerP(); renderPlanner(); }));
+  const sd = document.getElementById('start-date');
+  sd.addEventListener('change', () => { state.start = sd.value; saveStart(); renderPlanner(); });
   app.querySelectorAll('.shoplist li').forEach(li => li.addEventListener('click', e => {
     e.preventDefault();
     const done2 = loadDone();
@@ -298,6 +378,8 @@ function renderPlanner() {
   if (cd) cd.addEventListener('click', () => { saveDone(new Set()); renderPlanner(); });
   const cp = document.getElementById('clear-planner');
   if (cp) cp.addEventListener('click', () => { state.planner = {}; state.plannerP = {}; savePlanner(); savePlannerP(); renderPlanner(); });
+  const cs = document.getElementById('clear-short');
+  if (cs) cs.addEventListener('click', () => { state.short = new Set(); state.planner = {}; saveShort(); savePlanner(); renderPlanner(); });
 }
 
 const CAT = r => r.c === 'gebak' ? 'gebak' : 'maaltijd';
@@ -382,6 +464,7 @@ function renderList() {
     <div class="grid">
       ${items.map(r => `
         <div class="card" data-slug="${r.slug}">
+          <button class="addpl ${state.short.has(r.slug) ? 'on' : ''}" data-add="${r.slug}" title="Op de weekplanner shortlist">${state.short.has(r.slug) ? '&#10003;' : '+'}</button>
           <h3>${r.t}</h3>
           <div class="cat">${CAT(r) === 'gebak' ? 'Gebak' : 'Maaltijd'}</div>
         </div>`).join('')}
@@ -404,6 +487,12 @@ function renderList() {
   });
   app.querySelectorAll('.tab[data-cat]').forEach(b => b.addEventListener('click', () => { state.cat = b.dataset.cat; state.g = 'all'; render(); }));
   app.querySelectorAll('.tab[data-g]').forEach(b => b.addEventListener('click', () => { state.g = b.dataset.g; render(); }));
+  app.querySelectorAll('.addpl').forEach(b => b.addEventListener('click', e => {
+    e.stopPropagation();
+    const sl = b.dataset.add;
+    if (state.short.has(sl)) state.short.delete(sl); else state.short.add(sl);
+    saveShort(); renderList();
+  }));
   app.querySelectorAll('.card').forEach(c => c.addEventListener('click', () => {
     state.view = 'recipe'; state.slug = c.dataset.slug; state.factor = 1;
     location.hash = c.dataset.slug; window.scrollTo(0, 0); render();
@@ -452,7 +541,13 @@ function renderRecipe() {
         </div>
       </div>
       <button class="printbtn" onclick="window.print()">&#128424; Print dit recept</button>
+      <button class="printbtn ${state.short.has(r.slug) ? 'short-on' : ''}" id="add-short" style="${state.short.has(r.slug) ? 'background:var(--green);border-color:var(--green);color:#fff;' : ''}">${state.short.has(r.slug) ? '&#10003; Staat op de shortlist' : '+ Zet op de shortlist'}</button>
     </article>`;
+  const asb = document.getElementById('add-short');
+  if (asb) asb.addEventListener('click', () => {
+    if (state.short.has(r.slug)) state.short.delete(r.slug); else state.short.add(r.slug);
+    saveShort(); renderRecipe();
+  });
   document.getElementById('back').addEventListener('click', () => {
     state.view = 'list'; state.slug = null; location.hash = ''; render();
   });
