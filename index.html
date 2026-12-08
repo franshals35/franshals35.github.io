@@ -181,10 +181,12 @@
   ul.short select { max-width: 130px; flex: 0 0 auto; font: inherit; font-size: 0.72rem; border: 1px solid var(--line); border-radius: 8px; padding: 2px 4px; background: var(--card); color: var(--ink); }
   .placed { font-size: 0.72rem; color: var(--green); white-space: nowrap; }
   .xbtn { border: none; background: none; color: var(--muted); font-size: 1.05rem; cursor: pointer; padding: 0 2px; line-height: 1; }
+  .perssel { font: inherit; font-size: 0.72rem; border: 1px solid var(--line); border-radius: 6px; padding: 1px 2px; background: var(--card); color: var(--ink); max-width: 86px; }
+  .dayitem .perssel { margin-left: auto; }
   .xbtn:hover { color: var(--terra-dark); }
   .day.over { border-color: var(--green); background: #eef3ea; }
-  .dayitem { display: flex; align-items: center; justify-content: space-between; gap: 6px; background: var(--terra-light); border-radius: 8px; padding: 5px 8px; margin-top: 6px; font-size: 0.9rem; }
-  .dayitem .dtitle { cursor: pointer; min-width: 0; }
+  .dayitem { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; background: var(--terra-light); border-radius: 8px; padding: 5px 8px; margin-top: 6px; font-size: 0.9rem; }
+  .dayitem .dtitle { cursor: pointer; min-width: 0; flex: 1 1 100%; }
   .dayitem .dtitle:hover { color: var(--terra-dark); text-decoration: underline; }
   .emptyday { color: var(--muted); font-style: italic; font-size: 0.8rem; margin-top: 6px; }
   .day h3 small { color: var(--muted); font-weight: normal; font-size: 0.75em; }
@@ -237,6 +239,8 @@ function loadPlannerP() {
   try { return JSON.parse(localStorage.getItem('planner-pers') || '{}'); } catch (e) { return {}; }
 }
 function savePlannerP() { try { localStorage.setItem('planner-pers', JSON.stringify(state.plannerP)); } catch (e) {} }
+function getPers(i, s) { const v = state.plannerP && state.plannerP[i]; if (typeof v === 'number') return v; return (v && v[s]) || 5; }
+function setPers(i, s, p) { let v = (state.plannerP && state.plannerP[i]) || {}; if (typeof v === 'number') v = {}; v[s] = p; state.plannerP[i] = v; savePlannerP(); }
 function loadDone() {
   try { return new Set(JSON.parse(localStorage.getItem('boodschappen-done') || '[]')); } catch (e) { return new Set(); }
 }
@@ -254,7 +258,7 @@ function buildShoppingList() {
     slugs.forEach(slug => {
     if (!slug || !bySlug[slug]) return;
     const r = bySlug[slug];
-    const pers = (state.plannerP && state.plannerP[day]) || 5;
+    const pers = getPers(day, slug);
     const factor = r.b ? pers / r.b : 1;
     r.i.forEach(g => {
       const name = (g.name || '').trim();
@@ -270,9 +274,11 @@ function buildShoppingList() {
     });
   });
   const items = [...byKey.values()].map(it => ({
-    label: scaleAmount(it.num, it.unit, 1), name: it.name, note: it.note, key: 'a|' + it.name.toLowerCase() + '|' + it.unit
+    label: scaleAmount(it.num, it.unit, 1), name: it.name, note: it.note, num: it.num, unit: it.unit, key: 'a|' + it.name.toLowerCase() + '|' + it.unit
   }));
-  noAmt.forEach(it => items.push({ label: '', name: it.name, note: it.note, key: 'b|' + it.name.toLowerCase() }));
+  noAmt.forEach(it => items.push({ label: '', name: it.name, note: it.note, num: 0, unit: '', key: 'b|' + it.name.toLowerCase() }));
+  const groupOrder = u => ({ g: 0, ml: 1, st: 2, el: 3, tl: 4 }[u] ?? 5);
+  items.sort((a, b) => groupOrder(a.unit || '') - groupOrder(b.unit || '') || (b.num || 0) - (a.num || 0) || a.name.localeCompare(b.name, 'nl'));
   return items;
 }
 
@@ -328,8 +334,7 @@ function renderPlanner() {
           <div class="day dropzone" data-day="${i}">
             <h3>${lbl.wd} <small>${lbl.dm}</small></h3>
             ${slugs.length ? slugs.map(s => { const r = bySlug[s]; return r ? `
-            <div class="dayitem"><span class="dtitle" data-open="${s}">${r.t}</span><button class="xbtn" data-xday="${i}" data-slug="${s}" title="Van deze dag">&times;</button></div>` : ''; }).join('') : '<div class="emptyday">sleep een recept hierheen</div>'}
-            ${anyMeal ? `<div class="daybtns"><span class="lbl">personen:</span>${[2,3,4,5,6].map(p => `<button class="pbtn sm ${pers===p?'active':''}" data-day="${i}" data-p="${p}">${p}</button>`).join('')}</div>` : ''}
+            <div class="dayitem"><span class="dtitle" data-open="${s}">${r.t}</span>${r.b ? `<select class="perssel" data-pday="${i}" data-pslug="${s}" title="Aantal personen">${[2,3,4,5,6].map(p => `<option value="${p}" ${getPers(i,s)===p?'selected':''}>${p}p</option>`).join('')}</select>` : ''}<button class="xbtn" data-xday="${i}" data-slug="${s}" title="Van deze dag">&times;</button></div>` : ''; }).join('') : '<div class="emptyday">sleep een recept hierheen</div>'}
           </div>`; }).join('')}
         </div>
       </div>
@@ -364,6 +369,7 @@ function renderPlanner() {
   app.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => openRecipe(el.dataset.open)));
   app.querySelectorAll('[data-xshort]').forEach(b => b.addEventListener('click', () => { state.short.delete(b.dataset.xshort); [...Object.keys(state.planner)].forEach(d => { state.planner[d] = (state.planner[d] || []).filter(x => x !== b.dataset.xshort); if (!state.planner[d].length) delete state.planner[d]; }); saveShort(); savePlanner(); renderPlanner(); }));
   app.querySelectorAll('[data-xday]').forEach(b => b.addEventListener('click', () => { const d = b.dataset.xday; state.planner[d] = (state.planner[d] || []).filter(x => x !== b.dataset.slug); if (!state.planner[d].length) delete state.planner[d]; savePlanner(); renderPlanner(); }));
+  app.querySelectorAll('.perssel').forEach(sel => sel.addEventListener('change', () => { setPers(+sel.dataset.pday, sel.dataset.pslug, parseInt(sel.value, 10)); renderPlanner(); }));
   app.querySelectorAll('.daybtns .pbtn').forEach(b => b.addEventListener('click', () => { state.plannerP[b.dataset.day] = parseInt(b.dataset.p, 10); savePlannerP(); renderPlanner(); }));
   const sd = document.getElementById('start-date');
   sd.addEventListener('change', () => { state.start = sd.value; saveStart(); renderPlanner(); });
