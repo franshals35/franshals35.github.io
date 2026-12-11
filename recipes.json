@@ -2196,73 +2196,72 @@
       {
         "amount": 500,
         "name": "Gehakt, half-om-half",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 3,
         "name": "Boterhammen",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Kerriepoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 0.5,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 0.5,
         "name": "Nootmuskaat",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 2,
         "name": "Ketjap Manis",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 1,
         "name": "Paprikapoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
     "n": [],
     "s": [
-      "--Gehakt--",
       "Haal de korst van het brood, en week dit met 2 el melk en 2 tl ketjap manis. Prak dit fijn met het ei en klop op met de kruiden. Kneed het gehakt hierbij en maak daar 4 ballen van. Wentel deze door bloem.",
       "Braad de ballen op hoog vuur in circa 7 minuten rondom bruin (voortdurend keren).",
       "Laat de ballen dan 30 minuten nagaren op het kleinste pitje, eventueel in het begin blussen met een klein beetje water."
