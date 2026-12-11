@@ -1,83 +1,82 @@
 {
   "t": "Gehaktballen Mien",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 500,
       "unit": "g",
       "name": "Gehakt, half-om-half",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Boterhammen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Melk",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Kerriepoeder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "tl",
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "tl",
       "name": "Nootmuskaat",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "tl",
       "name": "Ketjap Manis",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Bloem",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Paprikapoeder",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
-    "--Gehakt--",
     "Haal de korst van het brood, en week dit met 2 el melk en 2 tl ketjap manis. Prak dit fijn met het ei en klop op met de kruiden. Kneed het gehakt hierbij en maak daar 4 ballen van. Wentel deze door bloem.",
     "Braad de ballen op hoog vuur in circa 7 minuten rondom bruin (voortdurend keren).",
     "Laat de ballen dan 30 minuten nagaren op het kleinste pitje, eventueel in het begin blussen met een klein beetje water."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
