@@ -1,7 +1,13 @@
 {
   "t": "Pannenkoeken",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [
+    "Groene pannekoeken, ongeveer 21 stuks (5 over)"
+  ],
   "i": [
     {
       "amount": 600,
@@ -25,40 +31,40 @@
       "amount": 3,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1100,
+      "amount": 800,
       "unit": "ml",
       "name": "Melk",
-      "note": "800+300"
+      "note": ""
+    },
+    {
+      "amount": 300,
+      "unit": "ml",
+      "name": "Melk",
+      "note": ""
     },
     {
       "amount": 550,
       "unit": "ml",
       "name": "Water",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Olie",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Zet schoteltjes op afzuigkap, ontdooi de spinazie (5 min magnetron).Voeg de helft van het water/melk bij de pannenkoek mix en de bloem, goed mixen. Voeg de 3 eieren, olie en zout toe => mixen. Doormixen en rest van het melk/water toevoegen. Als laatste de spinazie er bij mixen. Laat het een uur staan."
-  ],
-  "n": [
-    "Groene pannekoeken, ongeveer 21 stuks (5 over)"
-  ],
-  "g": [
-    "vlees"
   ]
 }
