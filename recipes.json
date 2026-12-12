@@ -6011,31 +6011,37 @@
       {
         "amount": 3,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
-        "amount": 1100,
+        "amount": 800,
         "name": "Melk",
-        "note": "800+300",
+        "note": "",
+        "unit": "ml"
+      },
+      {
+        "amount": 300,
+        "name": "Melk",
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 550,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
