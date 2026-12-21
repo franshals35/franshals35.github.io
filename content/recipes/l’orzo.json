@@ -1,0 +1,88 @@
+{
+  "t": "L’Orzo",
+  "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [
+    "Laura Vreeman’s kikkererwten orzo"
+  ],
+  "i": [
+    {
+      "amount": 750,
+      "unit": "g",
+      "name": "Kerstomaatjes",
+      "note": ""
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "orzo",
+      "note": ""
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "kikkererwten",
+      "note": "230 g uitlekgewicht"
+    },
+    {
+      "amount": 5,
+      "unit": "st",
+      "name": "Knoflook",
+      "note": ""
+    },
+    {
+      "amount": 1,
+      "unit": "tl",
+      "name": "Paprikapoeder",
+      "note": ""
+    },
+    {
+      "amount": 1,
+      "unit": "tl",
+      "name": "uienpoeder",
+      "note": ""
+    },
+    {
+      "amount": 900,
+      "unit": "ml",
+      "name": "Water",
+      "note": ""
+    },
+    {
+      "amount": 2,
+      "unit": "st",
+      "name": "Bouillonblokje",
+      "note": "net zoveel als bij een risotto"
+    },
+    {
+      "amount": 200,
+      "unit": "ml",
+      "name": "Crème Fraîche",
+      "note": ""
+    },
+    {
+      "amount": null,
+      "unit": "",
+      "name": "Geraspte Kaas",
+      "note": "Parmezaan"
+    },
+    {
+      "amount": null,
+      "unit": "",
+      "name": "Peterselie",
+      "note": "verse platte"
+    },
+    {
+      "amount": null,
+      "unit": "",
+      "name": "Peper",
+      "note": ""
+    }
+  ],
+  "s": [
+    "Verhit olie in een pan. Voeg de fijngesneden knoflooktenen, paprikapoeder, peper en uienpoeder toe aan de pan om kort te bakken. Voeg de kerstomaten, groentebouillon, orzo en uitgelekte kikkererwten toe.\nKook het geheel 8-10 minuten, zeer regelmatig de orzo losroeren. Voeg daarna de crème fraîche toe, goed mengen.  \nMaak af met de peterselie en serveer met de geraspte Parmezaanse kaas."
+  ]
+}
