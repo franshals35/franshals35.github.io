@@ -5003,6 +5003,94 @@
     ],
     "i": [
       {
+        "amount": 750,
+        "name": "Kerstomaatjes",
+        "note": "",
+        "unit": "g"
+      },
+      {
+        "amount": 400,
+        "name": "orzo",
+        "note": "",
+        "unit": "g"
+      },
+      {
+        "amount": 400,
+        "name": "kikkererwten",
+        "note": "230 g uitlekgewicht",
+        "unit": "g"
+      },
+      {
+        "amount": 5,
+        "name": "Knoflook",
+        "note": "",
+        "unit": "st"
+      },
+      {
+        "amount": 1,
+        "name": "Paprikapoeder",
+        "note": "",
+        "unit": "tl"
+      },
+      {
+        "amount": 1,
+        "name": "uienpoeder",
+        "note": "",
+        "unit": "tl"
+      },
+      {
+        "amount": 900,
+        "name": "Water",
+        "note": "",
+        "unit": "ml"
+      },
+      {
+        "amount": 2,
+        "name": "Bouillonblokje",
+        "note": "net zoveel als bij een risotto",
+        "unit": "st"
+      },
+      {
+        "amount": 200,
+        "name": "Crème Fraîche",
+        "note": "",
+        "unit": "ml"
+      },
+      {
+        "amount": null,
+        "name": "Geraspte Kaas",
+        "note": "Parmezaan",
+        "unit": ""
+      },
+      {
+        "amount": null,
+        "name": "Peterselie",
+        "note": "verse platte",
+        "unit": ""
+      },
+      {
+        "amount": null,
+        "name": "Peper",
+        "note": "",
+        "unit": ""
+      }
+    ],
+    "n": [
+      "Laura Vreeman’s kikkererwten orzo"
+    ],
+    "s": [
+      "Verhit olie in een pan. Voeg de fijngesneden knoflooktenen, paprikapoeder, peper en uienpoeder toe aan de pan om kort te bakken. Voeg de kerstomaten, groentebouillon, orzo en uitgelekte kikkererwten toe.\nKook het geheel 8-10 minuten, zeer regelmatig de orzo losroeren. Voeg daarna de crème fraîche toe, goed mengen.  \nMaak af met de peterselie en serveer met de geraspte Parmezaanse kaas."
+    ],
+    "t": "L’Orzo"
+  },
+  {
+    "b": 5,
+    "c": "maaltijd",
+    "g": [
+      "vega"
+    ],
+    "i": [
+      {
         "amount": 0.5,
         "name": "Bleekselderij",
         "note": "",
