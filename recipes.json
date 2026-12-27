@@ -4822,19 +4822,19 @@
         "unit": "st"
       },
       {
-        "amount": 4,
+        "amount": 5,
         "name": "Eieren",
         "note": "gekookt",
         "unit": "st"
       },
       {
-        "amount": 400,
+        "amount": 600,
         "name": "Sperziebonen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": 1,
+        "amount": 2,
         "name": "Paprika",
         "note": "rood",
         "unit": "st"
@@ -4842,19 +4842,19 @@
       {
         "amount": 4,
         "name": "Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 0.5,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
@@ -4872,23 +4872,23 @@
       {
         "amount": null,
         "name": "Rozemarijn",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
-        "amount": 350,
+        "amount": 425,
         "name": "Pasta",
         "note": "fusili",
         "unit": "g"
