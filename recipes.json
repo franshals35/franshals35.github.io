@@ -8964,7 +8964,7 @@
       {
         "amount": 300,
         "name": "Gehakt, runder",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -8982,25 +8982,25 @@
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 400,
         "name": "Rode wijn",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
@@ -9012,31 +9012,31 @@
       {
         "amount": 1,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peterselie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 350,
         "name": "Pasta",
-        "note": "spaghetti",
+        "note": "spaghetti, of tagliatelle voor Han",
         "unit": "g"
       },
       {
         "amount": null,
         "name": "Komkommer",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
