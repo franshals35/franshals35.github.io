@@ -3471,19 +3471,19 @@
       {
         "amount": 400,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 600,
         "name": "Wortels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": 1300,
+        "amount": 1500,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -3495,31 +3495,31 @@
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Boter",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
