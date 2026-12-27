@@ -6443,7 +6443,7 @@
     ],
     "i": [
       {
-        "amount": 300,
+        "amount": 425,
         "name": "Spekreepjes",
         "note": "eigenlijk panchetta",
         "unit": "g"
@@ -6515,7 +6515,7 @@
         "unit": null
       },
       {
-        "amount": 600,
+        "amount": 500,
         "name": "Pasta",
         "note": "penne",
         "unit": "g"
