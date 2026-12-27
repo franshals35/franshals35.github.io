@@ -9115,25 +9115,25 @@
       {
         "amount": 500,
         "name": "Sperziebonen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 400,
         "name": "Kokosmelk",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
-        "amount": 200,
+        "amount": 340,
         "name": "Rijst",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -9145,13 +9145,13 @@
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Tamarindepasta",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
@@ -9163,25 +9163,25 @@
       {
         "amount": 1,
         "name": "Komijn, gemalen",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 1,
         "name": "Kurkuma",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Gebakken uitjes",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
