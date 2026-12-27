@@ -1,25 +1,29 @@
 {
   "t": "Kerriebonen",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 4,
+  "n": [],
   "i": [
     {
       "amount": 300,
       "unit": "g",
       "name": "Kippedijen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Lenteui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Kerriepoeder",
-      "note": null
+      "note": ""
     },
     {
       "amount": 750,
@@ -37,19 +41,19 @@
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -58,9 +62,5 @@
     "Snipper en fruit de ui, later met de kerrie erbij en de harde stukken van de bosui.",
     "Schep de bonen, de kip en de kokosmelk erdoor.",
     "Snipper de bosui en voeg dit ook toe, goed doorwarmen."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
