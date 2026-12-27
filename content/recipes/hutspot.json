@@ -1,25 +1,29 @@
 {
   "t": "Hutspot",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 400,
       "unit": "g",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 600,
       "unit": "g",
       "name": "Wortels",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1300,
+      "amount": 1500,
       "unit": "g",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 200,
@@ -31,31 +35,31 @@
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Boter",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Melk",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -63,9 +67,5 @@
     "Kook de aardappels, wortel en ui 20 minuten",
     "Stamp alles fijn en maak de stamppot verder aan met de specerijen, melk, boter, jus, mosterd ect.",
     "Serveren met aangedroogde worst (of gewoon fijne worst)."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
