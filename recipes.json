@@ -8211,33 +8211,33 @@
     ],
     "i": [
       {
-        "amount": 500,
+        "amount": 600,
         "name": "Champignons",
         "note": "ook gekke soorten",
         "unit": "g"
       },
       {
-        "amount": 250,
+        "amount": 300,
         "name": "Risotto rijst",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": 2,
+        "amount": 2.5,
         "name": "Bouillonblokje",
-        "note": "voor 1 L bouillon",
+        "note": "voor 1,25 L bouillon",
         "unit": "st"
       },
       {
         "amount": 3,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 30,
         "name": "Pijnboompitten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
