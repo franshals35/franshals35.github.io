@@ -9992,13 +9992,13 @@
       {
         "amount": 350,
         "name": "Tofu",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Spitskool",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -10008,7 +10008,7 @@
         "unit": "g"
       },
       {
-        "amount": 200,
+        "amount": 230,
         "name": "Rijst",
         "note": "zilvervlies",
         "unit": "g"
@@ -10016,13 +10016,13 @@
       {
         "amount": 4,
         "name": "Sojasaus",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
