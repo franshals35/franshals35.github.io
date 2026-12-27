@@ -1,7 +1,11 @@
 {
   "t": "Pasta Prei Zalm",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vis"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 425,
@@ -13,61 +17,61 @@
       "amount": 2,
       "unit": "st",
       "name": "Prei",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "ml",
       "name": "Zure room",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Bloem",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "ml",
       "name": "Melk",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Citroen sap",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 375,
+      "amount": 425,
       "unit": "g",
       "name": "Pasta",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -76,9 +80,5 @@
     "Doe in een kom de bloem, citroensap, zure room en de melk en klop dit samen tot een mengsel. Pers de knoflook bij de prei, en laat dat nog even mee sudderen.",
     "Voeg het melk mengsel en de tomaat toe en laat dit langzaam opwarmen zodat de bloem gaar wordt. Haal de zalm los met een vork, en laat dit samen met de tomaten mee warmen in het mengsel.",
     "Breng op smaak met zout en peper (proeven!)."
-  ],
-  "n": [],
-  "g": [
-    "vis"
   ]
 }
