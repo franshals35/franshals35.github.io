@@ -1,7 +1,11 @@
 {
   "t": "Erwtensoep volgens Frank Rootinck",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 1500,
@@ -25,7 +29,7 @@
       "amount": 4,
       "unit": "st",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -37,7 +41,7 @@
       "amount": 750,
       "unit": "g",
       "name": "Spliterwten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
@@ -49,13 +53,13 @@
       "amount": 3.75,
       "unit": "l",
       "name": "Water",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 4,
+      "amount": 2,
       "unit": "st",
       "name": "Bouillonblokje",
-      "note": "2.7 g zout per blokjr"
+      "note": "4 g zout per blokje"
     }
   ],
   "s": [
@@ -78,9 +82,5 @@
     "2025: 4 cm onder de rand. helft ingevroren en helft overgegotenin kleinere pan. Hoeveelheid aanvullen tot 2,3L",
     "Unox rookworst zit ook 7 gram zout in, dus eigenlijk 14 gram zout voor deze dubbele lading! Is 0.66 g per bord.",
     "Probeer daarom eens 2 blokjes (het is 4 gram zout per blokje van 10 gram)"
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
