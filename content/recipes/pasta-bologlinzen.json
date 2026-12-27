@@ -1,7 +1,11 @@
 {
   "t": "Pasta Bologlinzen",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 50,
@@ -19,13 +23,13 @@
       "amount": 100,
       "unit": "g",
       "name": "Wortels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 250,
       "unit": "g",
       "name": "Champignons",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -37,43 +41,43 @@
       "amount": 300,
       "unit": "g",
       "name": "Pasta",
-      "note": "spaghetti"
+      "note": "spaghetti, of tagliatelle voor Han"
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Bouillonblokje",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Oregano",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Basilicum",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -85,7 +89,7 @@
       "amount": 140,
       "unit": "g",
       "name": "Tomaten puree",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -94,9 +98,5 @@
     "Voeg de tomaten, bouillonblokje en Ve-tsin toe, en laat 30 min sudderen. Na 10 minuten de linzen erbij. Voeg een beetje water toe indien het droogkookt.",
     "Kook de spaghetti 9 minuten.",
     "Laatste 5 min de oregano en basilicum toevoegen.."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
