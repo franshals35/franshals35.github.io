@@ -11494,22 +11494,22 @@
         "unit": "st"
       },
       {
-        "amount": 1,
+        "amount": 400,
         "name": "Mais",
-        "note": null,
-        "unit": "st"
+        "note": "",
+        "unit": "g"
       },
       {
-        "amount": 1,
+        "amount": 2,
         "name": "Gepelde Tomaten",
         "note": "4 ons",
         "unit": "st"
       },
       {
-        "amount": 1,
+        "amount": 400,
         "name": "Kidney Bonen",
-        "note": null,
-        "unit": "st"
+        "note": "",
+        "unit": "g"
       },
       {
         "amount": 1,
@@ -11520,31 +11520,31 @@
       {
         "amount": 125,
         "name": "Crème Fraîche",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 300,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
