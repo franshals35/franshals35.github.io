@@ -5589,27 +5589,27 @@
     ],
     "i": [
       {
-        "amount": 400,
+        "amount": 800,
         "name": "Bruine bonen",
         "note": "netto gewicht",
         "unit": "g"
       },
       {
-        "amount": 1,
+        "amount": 1.5,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
-        "amount": 500,
+        "amount": 600,
         "name": "Wortels",
-        "note": "grof geraspt",
+        "note": "grof geraspt (mes onderin)",
         "unit": "g"
       },
       {
-        "amount": 100,
+        "amount": 200,
         "name": "Geraspte Kaas",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -5621,19 +5621,19 @@
       {
         "amount": 4,
         "name": "Mayonaise",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 2,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "el"
       }
     ],
