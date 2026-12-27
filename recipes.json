@@ -4179,7 +4179,7 @@
       {
         "amount": 135,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -4191,19 +4191,19 @@
       {
         "amount": 193,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 59,
         "name": "Roomboter",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -4231,7 +4231,7 @@
     "s": [
       "Smelt de boter, meng daarin de suiker, snufje zout, vanillesuiker, eieren, citroenolie, warme melk en de bloem. Goed mengen en kneden, en 2 uur tot een dag in de koelkast laten opstijven.",
       "Vorm uit het deeg een balletje (2 cm rond) en plaats dit in het bakijzer. Stevig aandrukken en 1 minuut laten bakken (of wacht op de ping). Daarna af laten koelen op een rooster en in een trommel stoppen.",
-      "2024: 28 in een half uur."
+      "2024: 28 in een half uur.\n2025: 27 koeken"
     ],
     "t": "Kniepertjes"
   },
