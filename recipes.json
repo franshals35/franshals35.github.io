@@ -10372,7 +10372,7 @@
       {
         "amount": 250,
         "name": "Zelfrijzend bakmeel",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -10384,7 +10384,7 @@
       {
         "amount": 25,
         "name": "Yoghurt",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
@@ -10396,31 +10396,31 @@
       {
         "amount": 2,
         "name": "Vanillesuiker",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 4,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 110,
         "name": "Poedersuiker",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 100,
         "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -10448,7 +10448,7 @@
       "2. Laat hem 10-15 minuten afkoelen in de vorm (dit maakt de cake steviger en helpt loslaten).",
       "3. Stort de tulband op een rooster.",
       "4. Plaats de (schone) tulbandvorm weer over de cake terwijl hij verder afkoelt. De condens die vrijkomt wordt dan opnieuw opgenomen door de cake, waardoor deze minder uitdroogt.",
-      "Meng de poedersuiker met ongeveer 1 el citroensap, totdat het net een beetje vloeit. Bedek de tulband hiermee, en versier met suikerparels o.i.d."
+      "Meng de poedersuiker met ongeveer 1 el + 0.5 tl + 1/8e tl citroensap, totdat het net een beetje vloeit. Bedek de tulband hiermee, en versier met suikerparels o.i.d."
     ],
     "t": "Tulband, Kerst"
   },
