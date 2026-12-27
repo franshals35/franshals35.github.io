@@ -1,31 +1,35 @@
 {
   "t": "Nacho Groenten",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
-      "amount": 400,
+      "amount": 800,
       "unit": "g",
       "name": "Bruine bonen",
       "note": "netto gewicht"
     },
     {
-      "amount": 1,
+      "amount": 1.5,
       "unit": "st",
       "name": "Prei",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 500,
+      "amount": 600,
       "unit": "g",
       "name": "Wortels",
-      "note": "grof geraspt"
+      "note": "grof geraspt (mes onderin)"
     },
     {
-      "amount": 100,
+      "amount": 200,
       "unit": "g",
       "name": "Geraspte Kaas",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -37,27 +41,23 @@
       "amount": 4,
       "unit": "el",
       "name": "Mayonaise",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "el",
       "name": "Water",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Verwarm de oven voor op 200 graden.",
     "Bonen uitlekken en afspoelen. Prei in halve ringen en kort stoven. Wortels grof hakselen in de keukenmachine met het mes onderin. Kaas raspen. Dit alles mengen in de grootste ovenschaal en 10 in in de oven. Verdeel daarna de nacho's erover, en bedek met extra kaas. Overgebleven chips appart erbij serveren. Nogmaals 10 min in de oven op 200 graden. Meng het water, de mosterd en mayo voor de dip."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
