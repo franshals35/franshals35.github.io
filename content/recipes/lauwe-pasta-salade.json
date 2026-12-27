@@ -1,7 +1,11 @@
 {
   "t": "Lauwe pasta salade",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vis"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 2,
@@ -10,19 +14,19 @@
       "note": "op water"
     },
     {
-      "amount": 4,
+      "amount": 5,
       "unit": "st",
       "name": "Eieren",
       "note": "gekookt"
     },
     {
-      "amount": 400,
+      "amount": 600,
       "unit": "g",
       "name": "Sperziebonen",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1,
+      "amount": 2,
       "unit": "st",
       "name": "Paprika",
       "note": "rood"
@@ -31,19 +35,19 @@
       "amount": 4,
       "unit": "st",
       "name": "Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.5,
       "unit": "tl",
       "name": "Suiker",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -61,22 +65,22 @@
       "amount": null,
       "unit": null,
       "name": "Rozemarijn",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Basilicum",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 350,
+      "amount": 425,
       "unit": "g",
       "name": "Pasta",
       "note": "fusili"
@@ -85,9 +89,5 @@
   "s": [
     "Meng de olijfolie, wijnazijn, mosterd, geperste knoflook, suiker en rozemarijn met elkaar en laat dit lekker lang staan (af en toe goed schudden).",
     "Kook de pasta volgens de gebruiksaanwijzing. Snij de boontje in stukjes en kook ze 7 minuten. Snij de tomaten, paprika en de eieren in stukjes. Laat de tonijn uitlekken. Meng alle bestandsdelen met elkaar in een grote schaal (vergeet het beetje basilicum niet)."
-  ],
-  "n": [],
-  "g": [
-    "vis"
   ]
 }
