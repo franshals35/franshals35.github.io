@@ -24,7 +24,7 @@
       "note": "koude blokjes"
     },
     {
-      "amount": 0.5,
+      "amount": 0.25,
       "unit": "tl",
       "name": "Zout",
       "note": ""
@@ -66,7 +66,7 @@
       "note": ""
     },
     {
-      "amount": 60,
+      "amount": 100,
       "unit": "g",
       "name": "Rozijnen",
       "note": ""
