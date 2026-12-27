@@ -1,67 +1,71 @@
 {
   "t": "Broccoli spaghetti",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 500,
       "unit": "g",
       "name": "Broccoli",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Olie",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Basilicum",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Oregano",
-      "note": null
+      "note": ""
     },
     {
       "amount": 333,
       "unit": "g",
       "name": "Pasta",
-      "note": "spaghetti"
+      "note": "spaghetti, of tagliatelle voor Han"
     },
     {
       "amount": 0.5,
       "unit": "st",
       "name": "Bouillonblokje",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.125,
       "unit": "tl",
       "name": "Ve-Tsin",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -69,9 +73,5 @@
     "Voeg basilicum en oregano naar smaak toe.",
     "Kook de spaghetti zoals staat aangegeven op het pak.",
     "Serveren met geraspte kaas."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
