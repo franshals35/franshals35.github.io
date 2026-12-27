@@ -141,7 +141,7 @@
         "unit": "g"
       },
       {
-        "amount": 0.5,
+        "amount": 0.25,
         "name": "Zout",
         "note": "",
         "unit": "tl"
@@ -183,7 +183,7 @@
         "unit": "g"
       },
       {
-        "amount": 60,
+        "amount": 100,
         "name": "Rozijnen",
         "note": "",
         "unit": "g"
