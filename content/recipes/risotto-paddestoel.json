@@ -1,37 +1,41 @@
 {
   "t": "Risotto paddestoel",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
-      "amount": 500,
+      "amount": 600,
       "unit": "g",
       "name": "Champignons",
       "note": "ook gekke soorten"
     },
     {
-      "amount": 250,
+      "amount": 300,
       "unit": "g",
       "name": "Risotto rijst",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 2,
+      "amount": 2.5,
       "unit": "st",
       "name": "Bouillonblokje",
-      "note": "voor 1 L bouillon"
+      "note": "voor 1,25 L bouillon"
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 30,
       "unit": "g",
       "name": "Pijnboompitten",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -46,9 +50,5 @@
     "In een andere pan de pijnboompitten goudbakken.",
     "In nog een andere pan de gesneden paddestoelen 15 min goed aanbraden.",
     "Serveren met parmezaanse kaas."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
