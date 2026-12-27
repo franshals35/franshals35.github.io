@@ -1,13 +1,15 @@
 {
   "t": "Monchou taart",
-  "b": 4,
   "c": "gebak",
+  "g": [],
+  "b": 4,
+  "n": [],
   "i": [
     {
       "amount": 1,
       "unit": "st",
       "name": "Klopvast",
-      "note": null
+      "note": ""
     },
     {
       "amount": 240,
@@ -25,19 +27,19 @@
       "amount": 0.25,
       "unit": "l",
       "name": "Slagroom",
-      "note": null
+      "note": ""
     },
     {
       "amount": 200,
       "unit": "g",
       "name": "Monchou",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "g",
       "name": "Suiker",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -47,7 +49,7 @@
     }
   ],
   "s": [
-    "Vet de 26 cm springvorm in, leg op de bodem een bakpapiertje.",
+    "Vet de 26 cm springvorm in.",
     "De koeken heel fijn raspen met de keuken machine.",
     "Boter smelten en mengen met de koekkruimels. Dit in de springvorm drukken met een lepel, en laten opstijven in de koelkast.",
     "Slagroom met klopvast (zonder suiker) stijf kloppen.",
@@ -55,7 +57,5 @@
     "Dit mengsel glad verdelen in de springvorm.",
     "Daarbovenop de vlaaivulling verdelen.",
     "Enkele uren in de koelkast laten opstijven."
-  ],
-  "n": [],
-  "g": []
+  ]
 }
