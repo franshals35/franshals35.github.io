@@ -6788,61 +6788,61 @@
       {
         "amount": 2,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 125,
         "name": "Zure room",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 2,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 125,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
-        "amount": 375,
+        "amount": 425,
         "name": "Pasta",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
