@@ -3834,7 +3834,7 @@
     "t": "Karnemelk Appeltaart uit Belgie"
   },
   {
-    "b": 5,
+    "b": 4,
     "c": "maaltijd",
     "g": [
       "vlees"
@@ -3843,19 +3843,19 @@
       {
         "amount": 300,
         "name": "Kippedijen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Lenteui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Kerriepoeder",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
@@ -3873,19 +3873,19 @@
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
