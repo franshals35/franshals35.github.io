@@ -1,19 +1,23 @@
 {
   "t": "Koude pasta salade",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 200,
       "unit": "g",
       "name": "Salamiplakken",
-      "note": null
+      "note": ""
     },
     {
       "amount": 400,
       "unit": "g",
       "name": "Broccoli",
-      "note": null
+      "note": ""
     },
     {
       "amount": 4,
@@ -25,19 +29,19 @@
       "amount": 4,
       "unit": "st",
       "name": "Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Mosterd",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Rozemarijn",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -52,7 +56,7 @@
       "note": "Wijnazijn"
     },
     {
-      "amount": 200,
+      "amount": 400,
       "unit": "g",
       "name": "Pasta",
       "note": "fusili"
@@ -62,9 +66,5 @@
     "Bereiding (liefst 1 dag van tevoren):",
     "Meng de olijfolie, wijnazijn, mosterd en rozemarijn met elkaar en laat dit minstens een uur staan.",
     "Kook de pasta volgens de gebruiksaanwijzing. Kook de broccoli gaar (niet te). Snij de salami worst, de tomaten en de feta kaas (of eieren) kleine stukjes. Verdeel de olijven in vieren. Meng alle bestandsdelen met elkaar in een grote schaal. Laat dit enkele uren in de koelkast afkoelen."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
