@@ -6006,19 +6006,19 @@
       {
         "amount": 15,
         "name": "Vissticks",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 220,
         "name": "Rijstnoodles",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 4,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -6030,37 +6030,37 @@
       {
         "amount": 1,
         "name": "Paksoi",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Tamarindepasta",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 3,
         "name": "Vissaus",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Azijn",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Honing",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Sojasaus",
-        "note": null,
+        "note": "",
         "unit": "el"
       }
     ],
@@ -6068,7 +6068,7 @@
     "s": [
       "Borden voorverwarmen op 90 graden.",
       "Wel de rijstnoodles 4 min in heet water, afgieten (vergiet), afspoelen, scheutje olie, en wegzetten.",
-      "Bak de visstick rustig in een pan met wat olie.",
+      "Bak de visstick rustig in een pan met wat olie (10 min)",
       "Breng de tamarinde, vissaus, honing, azijn en sojasaus even aan de kook, en zet weg.",
       "Snij de paksoi, wok 3 min, zet appart (oven 90 graden).",
       "Roerbak de eieren met een beetje zout&peper, en doe bij de paksoi.",
