@@ -3406,9 +3406,9 @@
         "unit": "g"
       },
       {
-        "amount": 1.1,
+        "amount": 1.5,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "kg"
       },
       {
@@ -3432,13 +3432,13 @@
       {
         "amount": 0.25,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
