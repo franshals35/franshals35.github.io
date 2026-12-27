@@ -1,37 +1,39 @@
 {
   "t": "Nieuwjaarskoeken",
-  "b": 25,
   "c": "gebak",
+  "g": [],
+  "b": 25,
+  "n": [],
   "i": [
     {
       "amount": 91,
       "unit": "g",
       "name": "Bruine suiker",
-      "note": null
+      "note": ""
     },
     {
       "amount": 45,
       "unit": "g",
       "name": "Stroop",
-      "note": null
+      "note": ""
     },
     {
       "amount": 183,
       "unit": "g",
       "name": "Bloem",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1.1,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 45,
       "unit": "g",
       "name": "Roomboter",
-      "note": null
+      "note": ""
     },
     {
       "amount": 55,
@@ -43,7 +45,7 @@
       "amount": 1,
       "unit": "st",
       "name": "Droge worst",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -58,8 +60,6 @@
     "Stevig aandrukken en 1 minuut laten bakken, of wachten op de ping (Cloer stand 4,5).",
     "Wanneer klaar, snijd de koek die over het randje is gelopen er af, want die wordt nooit hard en dat is niet lekker.",
     "Favoriet van Wim Lutke.",
-    "2024, 24 koeken."
-  ],
-  "n": [],
-  "g": []
+    "2024, 24 koeken.\n2025, 21 koeken."
+  ]
 }
