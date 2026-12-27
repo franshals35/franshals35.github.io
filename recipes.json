@@ -4447,13 +4447,13 @@
       {
         "amount": 200,
         "name": "Salamiplakken",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 400,
         "name": "Broccoli",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -4465,19 +4465,19 @@
       {
         "amount": 4,
         "name": "Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Rozemarijn",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -4493,7 +4493,7 @@
         "unit": "tl"
       },
       {
-        "amount": 200,
+        "amount": 400,
         "name": "Pasta",
         "note": "fusili",
         "unit": "g"
