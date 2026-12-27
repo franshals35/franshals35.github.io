@@ -6285,25 +6285,25 @@
       {
         "amount": 1,
         "name": "Bloemkool",
-        "note": null,
+        "note": "",
         "unit": "kg"
       },
       {
         "amount": 430,
         "name": "Pasta",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 3,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
-        "amount": 1,
+        "amount": 2,
         "name": "Miso",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
