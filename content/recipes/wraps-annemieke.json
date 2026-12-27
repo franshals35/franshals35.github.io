@@ -1,7 +1,11 @@
 {
   "t": "Wraps Annemieke",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 200,
@@ -16,22 +20,22 @@
       "note": "3x8 medium"
     },
     {
-      "amount": 1,
-      "unit": "st",
+      "amount": 400,
+      "unit": "g",
       "name": "Mais",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1,
+      "amount": 2,
       "unit": "st",
       "name": "Gepelde Tomaten",
       "note": "4 ons"
     },
     {
-      "amount": 1,
-      "unit": "st",
+      "amount": 400,
+      "unit": "g",
       "name": "Kidney Bonen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -43,31 +47,31 @@
       "amount": 125,
       "unit": "ml",
       "name": "Crème Fraîche",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Ui",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 300,
       "unit": "g",
       "name": "Geraspte Kaas",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -78,9 +82,5 @@
   ],
   "s": [
     "Fruit gesnipperde ui en teentje knoflook 3 minuten in olie. Bal de gehakt erin rul. Voeg tomaat, mais, bonen en de peper toe en kook alles 5 minuten. Was de sla en leg de losse bladeren in een schaal. Maak de saus af met de crème fraiche. Bereid de wraps zoals aangegeven op de verpakking. Wraps, saus, sla en kaas apart serveren."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
