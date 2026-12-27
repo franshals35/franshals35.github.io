@@ -1,7 +1,11 @@
 {
   "t": "Hete bliksem",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 600,
@@ -16,10 +20,10 @@
       "note": "Zuur (Goudrenet)"
     },
     {
-      "amount": 1.1,
+      "amount": 1.5,
       "unit": "kg",
       "name": "Aardappels",
-      "note": null
+      "note": ""
     },
     {
       "amount": 250,
@@ -43,13 +47,13 @@
       "amount": 0.25,
       "unit": "tl",
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": 50,
@@ -67,9 +71,5 @@
     "Meng de kruidnagel, zout en kaneel erdoor.",
     "Stamp de aardappelen en appels door elkaar en maak er met de kruiden en de boter (jus) een smeuïge stamppot van (met zout en peper)",
     "Schep het spek erdoor en serveer de hete bliksem direct."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
