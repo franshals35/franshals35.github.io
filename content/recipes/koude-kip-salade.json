@@ -1,34 +1,38 @@
 {
   "t": "Koude Kip salade",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 300,
       "unit": "g",
       "name": "Gerookte kipfilet",
-      "note": null
+      "note": ""
     },
     {
       "amount": 400,
       "unit": "g",
       "name": "Wortels",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 0.5,
+      "amount": 1,
       "unit": "l",
       "name": "Perzik uit blik",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 250,
+      "amount": 500,
       "unit": "g",
       "name": "Kerstomaatjes",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 250,
+      "amount": 450,
       "unit": "g",
       "name": "Pasta",
       "note": "fusili"
@@ -39,9 +43,5 @@
     "Snij de kerstomaatjes half door., de kipfilet en de uitgelekte perziken in stukken. Meng alles samen.",
     "Maak een dressing van 2 delen olie, 1 deel balsamico azijn, tijm basilicum en een eetlepel perzik sap.",
     "Eventueel serveren met geroosterde pijnboompitten"
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
