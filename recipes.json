@@ -5467,7 +5467,7 @@
       {
         "amount": 1,
         "name": "Klopvast",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -5485,19 +5485,19 @@
       {
         "amount": 0.25,
         "name": "Slagroom",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
         "amount": 200,
         "name": "Monchou",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 125,
         "name": "Suiker",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -5509,7 +5509,7 @@
     ],
     "n": [],
     "s": [
-      "Vet de 26 cm springvorm in, leg op de bodem een bakpapiertje.",
+      "Vet de 26 cm springvorm in.",
       "De koeken heel fijn raspen met de keuken machine.",
       "Boter smelten en mengen met de koekkruimels. Dit in de springvorm drukken met een lepel, en laten opstijven in de koelkast.",
       "Slagroom met klopvast (zonder suiker) stijf kloppen.",
