@@ -4400,29 +4400,29 @@
       {
         "amount": 300,
         "name": "Gerookte kipfilet",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 400,
         "name": "Wortels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": 0.5,
+        "amount": 1,
         "name": "Perzik uit blik",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
-        "amount": 250,
+        "amount": 500,
         "name": "Kerstomaatjes",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
-        "amount": 250,
+        "amount": 450,
         "name": "Pasta",
         "note": "fusili",
         "unit": "g"
