@@ -1,79 +1,78 @@
 {
   "t": "Quiche Prei",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
-      "amount": 1,
+      "amount": 2.5,
       "unit": "st",
       "name": "Prei",
-      "note": null
+      "note": ""
     },
     {
       "amount": 150,
       "unit": "g",
       "name": "Geraspte Kaas",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 250,
+      "amount": 400,
       "unit": "g",
       "name": "Champignons",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "ml",
       "name": "Crème Fraîche",
-      "note": null
+      "note": ""
     },
     {
       "amount": 4,
       "unit": "st",
       "name": "Eieren",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Miso",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Paneermeel",
-      "note": null
+      "note": ""
     },
     {
       "amount": 0.25,
       "unit": "tl",
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Oregano",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
     "Maak een quiche deeg, en bak deze blind in 20 min op 190 graden (ook in dit boek).",
-    "Maak de prei schoon en snij in halve ringen. Zachtjes fruiten in olie, samen met de knoflook.",
-    "Bak de champignons op hoog vuur bruin.",
+    "Bak de champignons op hoog vuur bruin. Maak de prei schoon en snij in halve ringen. Zachtjes fruiten bij de champignons, samen met de knoflook en de miso.",
     "Klop drie eieren luchtig met de creme fraiche en een beetje melk. Voeg zout en peper toe naar smaak, echt doen, anders wordt het te flauw. Leg een flinke bodem van paneermeel op het deeg in de blind gebakken quiche vorm.",
     "Doe de geraspte kaas door het opgeklopte ei met de oregano, en doe dit in de quiche vorm.",
     "Het geheel nogmaals 20 minuten in de oven op 190°C."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
