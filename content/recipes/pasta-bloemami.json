@@ -1,31 +1,35 @@
 {
   "t": "Pasta Bloemami",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 1,
       "unit": "kg",
       "name": "Bloemkool",
-      "note": null
+      "note": ""
     },
     {
       "amount": 430,
       "unit": "g",
       "name": "Pasta",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1,
+      "amount": 2,
       "unit": "el",
       "name": "Miso",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -50,9 +54,5 @@
     "Verwarm de oven (hetelucht) op 180 graden. Snijd de bloemkool in hapklare roosjes. Doe ze in een ovenschaal en hussel door wat zonnebloemolie. Rooster zo'n 30 minuten in de oven, tot de roosjes gaar zijn en bruine randjes hebben. Bak de pitten goudbruin.",
     "Zet de pasta op en kook volgens de verpakking gaar. Bak, terwijl de pasta kookt, de knoflook in olie glazig in een koekenpan. Zet het vuur laag en voeg de miso en ongeveer 150 ml pastawater toe en roer door elkaar tot een gladde saus. Breng op smaak met peper.",
     "Meng de groente, pasta, gsneden bieslook en misosaus door elkaar. Schep op borden. Garneer met Parmezaanse kaas."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
