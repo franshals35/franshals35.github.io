@@ -591,13 +591,13 @@
       {
         "amount": 500,
         "name": "Pastinaak",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 250,
         "name": "Slagroom",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
@@ -609,19 +609,19 @@
       {
         "amount": 250,
         "name": "Pasta",
-        "note": "spaghetti",
+        "note": "spaghetti, of tagliatelle voor Han",
         "unit": "g"
       },
       {
         "amount": 3,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Citroen sap",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
@@ -639,7 +639,7 @@
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
@@ -6349,13 +6349,13 @@
       {
         "amount": 100,
         "name": "Wortels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 250,
         "name": "Champignons",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -6367,43 +6367,43 @@
       {
         "amount": 300,
         "name": "Pasta",
-        "note": "spaghetti",
+        "note": "spaghetti, of tagliatelle voor Han",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -6415,7 +6415,7 @@
       {
         "amount": 140,
         "name": "Tomaten puree",
-        "note": null,
+        "note": "",
         "unit": "g"
       }
     ],
