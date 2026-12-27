@@ -1,31 +1,37 @@
 {
   "t": "Sperzie curry",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [
+    "https://foxilicious.nl/2018/11/05/frisse-curry-met-sperziebonen/"
+  ],
   "i": [
     {
       "amount": 500,
       "unit": "g",
       "name": "Sperziebonen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Gepelde Tomaten",
-      "note": null
+      "note": ""
     },
     {
       "amount": 400,
       "unit": "ml",
       "name": "Kokosmelk",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 200,
+      "amount": 340,
       "unit": "g",
       "name": "Rijst",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -37,13 +43,13 @@
       "amount": 2,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Tamarindepasta",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
@@ -55,25 +61,25 @@
       "amount": 1,
       "unit": "tl",
       "name": "Komijn, gemalen",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "tl",
       "name": "Kurkuma",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Gebakken uitjes",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -81,11 +87,5 @@
     "Fruit de ui en knoflook. De tamarindepasta, koriander, komijn, djahe en kurkuma 1 min meebakken.",
     "Blus met de tomaat en daarna de kokosmelk, voeg speriebonen toe, met beetje zout, laat 15 min sudderen.",
     "Serveren met gebakken uitjes."
-  ],
-  "n": [
-    "https://foxilicious.nl/2018/11/05/frisse-curry-met-sperziebonen/"
-  ],
-  "g": [
-    "vega"
   ]
 }
