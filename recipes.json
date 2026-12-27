@@ -720,61 +720,61 @@
       {
         "amount": 500,
         "name": "Broccoli",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 333,
         "name": "Pasta",
-        "note": "spaghetti",
+        "note": "spaghetti, of tagliatelle voor Han",
         "unit": "g"
       },
       {
         "amount": 0.5,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 0.125,
         "name": "Ve-Tsin",
-        "note": null,
+        "note": "",
         "unit": "tl"
       }
     ],
