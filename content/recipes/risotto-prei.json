@@ -1,19 +1,23 @@
 {
   "t": "Risotto Prei",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
-      "amount": 250,
+      "amount": 350,
       "unit": "g",
       "name": "Risotto rijst",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2.5,
       "unit": "st",
       "name": "Prei",
-      "note": null
+      "note": ""
     },
     {
       "amount": 2,
@@ -25,13 +29,13 @@
       "amount": 200,
       "unit": "ml",
       "name": "Slagroom",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Nacho chips",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -43,16 +47,16 @@
       "amount": null,
       "unit": null,
       "name": "Zout",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
-      "amount": 1,
+      "amount": 1.5,
       "unit": "l",
       "name": "Water",
       "note": "voor de bouillon"
@@ -60,9 +64,5 @@
   ],
   "s": [
     "De prei in dunne halve ringen snijden, 5 min smoren in de boter. De risotto rijst even mee sudderen zodat de korrels glazig worden. Dan de bouillon lepel voor lepel erbij totdat de rijst niets meer op neemt (duurt 20 min). Roer dan de room erdoor, voeg (zout en) peper naar smaak toe, en serveer met geraspte Parmezaanse kaas."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
