@@ -1963,7 +1963,7 @@
       {
         "amount": 4,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -1975,7 +1975,7 @@
       {
         "amount": 750,
         "name": "Spliterwten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -1987,13 +1987,13 @@
       {
         "amount": 3.75,
         "name": "Water",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
-        "amount": 4,
+        "amount": 2,
         "name": "Bouillonblokje",
-        "note": "2.7 g zout per blokjr",
+        "note": "4 g zout per blokje",
         "unit": "st"
       }
     ],
