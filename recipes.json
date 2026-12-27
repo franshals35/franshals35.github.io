@@ -1656,49 +1656,49 @@
       {
         "amount": 2,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Olie",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 350,
         "name": "Pasta",
-        "note": "spaghetti",
+        "note": "spaghetti, of tagliatelle voor Han",
         "unit": "g"
       },
       {
         "amount": 0.5,
         "name": "Bouillonblokje",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -1710,7 +1710,7 @@
       {
         "amount": 1,
         "name": "Miso",
-        "note": null,
+        "note": "",
         "unit": "el"
       }
     ],
