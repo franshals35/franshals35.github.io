@@ -11743,73 +11743,67 @@
       {
         "amount": 250,
         "name": "Spekjes, gerookt",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 500,
         "name": "Zuurkool",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1000,
         "name": "Aardappels",
-        "note": null,
-        "unit": "g"
-      },
-      {
-        "amount": 70,
-        "name": "Rozijnen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 0.5,
         "name": "Perzik uit blik",
-        "note": null,
+        "note": "",
         "unit": "l"
       },
       {
         "amount": 1,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Mosterd",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Nootmuskaat",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Melk",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [],
     "s": [
-      "Snipper en fruit de ui. Doe daar de zuurkool, de rozijnen en een beetje water in. Laat dit 30 minuten stomen. Bak zachtjes de spekjes uit. Kook de aardappels gaar.",
+      "Snipper en fruit de ui. Doe daar de zuurkool en een beetje water in. Laat dit 30 minuten stomen. Bak zachtjes de spekjes uit. Kook de aardappels gaar.",
       "Stamp de aardappels met het spekvet, de mosterd, zout, peper en nootmuskaat, en een beetje melk.",
       "Stamp daarna de afgegoten zuurkool erdoor, en schep de spekjes en perzik als laatste erdoorheen."
     ],
