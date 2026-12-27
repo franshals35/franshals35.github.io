@@ -8265,15 +8265,15 @@
     ],
     "i": [
       {
-        "amount": 250,
+        "amount": 350,
         "name": "Risotto rijst",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 2.5,
         "name": "Prei",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -8285,13 +8285,13 @@
       {
         "amount": 200,
         "name": "Slagroom",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
         "amount": null,
         "name": "Nacho chips",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
@@ -8303,17 +8303,17 @@
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
-        "amount": 1,
+        "amount": 1.5,
         "name": "Water",
         "note": "voor de bouillon",
         "unit": "l"
