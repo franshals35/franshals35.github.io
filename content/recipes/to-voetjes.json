@@ -1,19 +1,23 @@
 {
   "t": "To-voetjes",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 350,
       "unit": "g",
       "name": "Tofu",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "st",
       "name": "Spitskool",
-      "note": null
+      "note": ""
     },
     {
       "amount": 75,
@@ -22,7 +26,7 @@
       "note": "ongezouten"
     },
     {
-      "amount": 200,
+      "amount": 230,
       "unit": "g",
       "name": "Rijst",
       "note": "zilvervlies"
@@ -31,13 +35,13 @@
       "amount": 4,
       "unit": "el",
       "name": "Sojasaus",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Olie",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -51,9 +55,5 @@
     "Spitskool in 5 minuten wokken, daarna tofu erbij en beetje doorwarmen.",
     "Op smaak brengen met peper.",
     "Serveren met cashewnoten."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
