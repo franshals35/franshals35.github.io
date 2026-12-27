@@ -4588,43 +4588,43 @@
       {
         "amount": 1,
         "name": "Courgette",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Aubergine",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 2,
         "name": "Ui",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 1,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Oregano",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Basilicum",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": 3,
         "name": "Gepelde Tomaten",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -4636,13 +4636,13 @@
       {
         "amount": 250,
         "name": "Mozzerela",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 200,
-        "name": "Geraspte Kaas",
-        "note": "parmezaan en gewoon",
+        "name": "Kaas",
+        "note": "gewone plakken en geraspt",
         "unit": "g"
       },
       {
@@ -4650,6 +4650,12 @@
         "name": "Lasagna",
         "note": "bladen",
         "unit": "st"
+      },
+      {
+        "amount": 0.25,
+        "name": "Zout",
+        "note": "",
+        "unit": "tl"
       }
     ],
     "n": [
@@ -4658,13 +4664,13 @@
     ],
     "s": [
       "Verwarm oven voor op 210 graden.",
-      "Snipper en fruit de ui in een pan, voeg tomaten toe en laat tot 20 min sudderen.",
+      "Snipper en fruit de ui en knoflook in een pan samen met de kruiden. Voeg tomaten toe en laat tot 20 min sudderen.",
       "Snijd de courgette en de aubergine in ronde plakken van ca. 2 milimeter, en leg ze op een rooster op bakpapier.",
-      "Verhit wat olie in een koekenpan en bak hierin de spinazie 5 min. tot het geslonken is. Laat uitlekken in een vergiet.",
+      "Verhit wat olie in een koekenpan en bak hierin de spinazie 5 min. tot het geslonken is.",
       "Meng wat olie met de kruiden en peper en zout, en besprenkel de plakken daarmee.",
-      "Doe die de groenten 10 min in de oven, halverwege keren.",
+      "Doe dan de groenten 10 min in de oven.",
       "Zet de oven daarna op 190 graden.",
-      "Snijd de mozzarella in plakken en rasp de kaas grof. Bedek de schaal met een laagje tomatensaus en daarna met een laag van lasagnebladen. Leg hierop wat spinazie, courgette, aubergine, mozzarella, geraspte kaas en tomatensaus. Herhaal vier keer tot de ingrediënten op zijn. Eindig met tomatensaus en kaas.",
+      "Snijd de mozzarella in plakken. Bedek de schaal met 1/3 van de tomatensaus en daarna met een laag van lasagnebladen. Leg hierop 1/2 van de spinazie, dan de courgette of aubergine en dan afdekken met plakjes kaas. Doe dat nogmaals. Eindig daarna met tomatensaus en de mozzerella.",
       "Bak de lasagne ca. 30 min. in het midden van de oven."
     ],
     "t": "Lasagna groenten"
