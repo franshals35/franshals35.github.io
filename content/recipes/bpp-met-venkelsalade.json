@@ -1,19 +1,23 @@
 {
   "t": "BPP met venkelsalade",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vega"
+  ],
+  "b": 5,
+  "n": [],
   "i": [
     {
       "amount": 500,
       "unit": "g",
       "name": "Pastinaak",
-      "note": null
+      "note": ""
     },
     {
       "amount": 250,
       "unit": "ml",
       "name": "Slagroom",
-      "note": null
+      "note": ""
     },
     {
       "amount": 400,
@@ -25,19 +29,19 @@
       "amount": 250,
       "unit": "g",
       "name": "Pasta",
-      "note": "spaghetti"
+      "note": "spaghetti, of tagliatelle voor Han"
     },
     {
       "amount": 3,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 1,
       "unit": "el",
       "name": "Citroen sap",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
@@ -55,7 +59,7 @@
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -66,9 +70,5 @@
     "Dan citroensap toevoegen, en eventueel kokend water toevoegen aan het eind als een risotto.",
     "Op het eind de gehakte peterselie toevoegen.",
     "Serveren met parmesaanse kaas."
-  ],
-  "n": [],
-  "g": [
-    "vega"
   ]
 }
