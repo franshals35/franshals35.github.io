@@ -8924,19 +8924,19 @@
       {
         "amount": 1400,
         "name": "Aardappels",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 800,
         "name": "Snijbonen",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 75,
         "name": "Cashewnoten",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -8944,6 +8944,12 @@
         "name": "Witte bonen",
         "note": "uit blik Cannellini",
         "unit": "g"
+      },
+      {
+        "amount": 1,
+        "name": "Miso",
+        "note": "altijd witte",
+        "unit": "el"
       }
     ],
     "n": [
@@ -8955,7 +8961,7 @@
       "Blancheer de snijbonen tot ze beetgaar zijn (heel fijn gesneden 3 min tot minder fijn gesneden 8 minuten) (of 6 min met wat water in de magnetron).",
       "Doe de cashewnoten 8 minuten op 180 graden, of rooster ze in een droge koekenpan.",
       "Spoel de witte bonen af onder de kraan.",
-      "Pureer de aardappels, voeg zout, peper en nootmuskaat toe en genoeg warme melk om het smeuig te maken. Schep de snijbonen en witte bonen er doorheen. Serveer de cashewnoten er apart bij."
+      "Pureer de aardappels, voeg miso, zout, peper en nootmuskaat toe en genoeg warme melk om het smeuig te maken. Schep de snijbonen en witte bonen er doorheen. Serveer de cashewnoten er apart bij."
     ],
     "t": "Snijbonen stamppot"
   },
