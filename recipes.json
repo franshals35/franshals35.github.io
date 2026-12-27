@@ -5704,31 +5704,31 @@
       {
         "amount": 91,
         "name": "Bruine suiker",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 45,
         "name": "Stroop",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 183,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
         "amount": 1.1,
         "name": "Eieren",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 45,
         "name": "Roomboter",
-        "note": null,
+        "note": "",
         "unit": "g"
       },
       {
@@ -5740,7 +5740,7 @@
       {
         "amount": 1,
         "name": "Droge worst",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
@@ -5757,7 +5757,7 @@
       "Stevig aandrukken en 1 minuut laten bakken, of wachten op de ping (Cloer stand 4,5).",
       "Wanneer klaar, snijd de koek die over het randje is gelopen er af, want die wordt nooit hard en dat is niet lekker.",
       "Favoriet van Wim Lutke.",
-      "2024, 24 koeken."
+      "2024, 24 koeken.\n2025, 21 koeken."
     ],
     "t": "Nieuwjaarskoeken"
   },
