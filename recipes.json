@@ -3577,7 +3577,7 @@
     "t": "Japans"
   },
   {
-    "b": 5,
+    "b": 4,
     "c": "maaltijd",
     "g": [
       "vlees"
@@ -3586,19 +3586,19 @@
       {
         "amount": 1,
         "name": "Knoflook",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": 3,
         "name": "Maïzena",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": 125,
         "name": "Kippenbouillon",
-        "note": null,
+        "note": "",
         "unit": "ml"
       },
       {
@@ -3634,7 +3634,7 @@
       {
         "amount": 200,
         "name": "Schouderham",
-        "note": "1 dikke plak, standje 8 (vooraf bestellen",
+        "note": "1 dikke plak, standje 8 (vooraf bestellen) Kan ook zonder.",
         "unit": "g"
       },
       {
@@ -3652,26 +3652,26 @@
       {
         "amount": 1,
         "name": "Paprika",
-        "note": null,
+        "note": "",
         "unit": "st"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Bloem",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
     "n": [],
     "s": [
       "Caquelon voor gebruik 2 uur in koud water zetten.",
-      "In aparte pan op het vuur de melk met maizena en bouillon verwarmen, en de geraspte kaas erin smelten. (Kaas mag niet koken, alleen smelten).",
+      "In aparte pan op het vuur de melk met maizena en bouillon verwarmen, en de geraspte kaas erin smelten. (Kaas mag niet koken, alleen smelten)",
       "Knoflook teen in twee helften, en caqulon mee insmeren. Eventueel erin laten. Kaasmengsel overgieten in de caquelon en serveren.",
       "Champs in helften (ze krimpen) 16 min onder gril."
     ],
