@@ -1,25 +1,29 @@
 {
   "t": "Kaasfondue",
-  "b": 5,
   "c": "maaltijd",
+  "g": [
+    "vlees"
+  ],
+  "b": 4,
+  "n": [],
   "i": [
     {
       "amount": 1,
       "unit": "st",
       "name": "Knoflook",
-      "note": null
+      "note": ""
     },
     {
       "amount": 3,
       "unit": "tl",
       "name": "Maïzena",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
       "unit": "ml",
       "name": "Kippenbouillon",
-      "note": null
+      "note": ""
     },
     {
       "amount": 125,
@@ -73,19 +77,19 @@
       "amount": 1,
       "unit": "st",
       "name": "Paprika",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Peper",
-      "note": null
+      "note": ""
     },
     {
       "amount": null,
       "unit": null,
       "name": "Bloem",
-      "note": null
+      "note": ""
     }
   ],
   "s": [
@@ -93,9 +97,5 @@
     "In aparte pan op het vuur de melk met maizena en bouillon verwarmen, en de geraspte kaas erin smelten. (Kaas mag niet koken, alleen smelten).",
     "Knoflook teen in twee helften, en caqulon mee insmeren. Eventueel erin laten. Kaasmengsel overgieten in de caquelon en serveren.",
     "Champs in helften (ze krimpen) 16 min onder gril."
-  ],
-  "n": [],
-  "g": [
-    "vlees"
   ]
 }
