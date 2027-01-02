@@ -2632,25 +2632,25 @@
       {
         "amount": 3,
         "name": "Mayonaise",
-        "note": null,
+        "note": "",
         "unit": "el"
       },
       {
         "amount": 1,
         "name": "Cayennepeper",
-        "note": null,
+        "note": "",
         "unit": "tl"
       },
       {
         "amount": null,
         "name": "Peper",
-        "note": null,
+        "note": "",
         "unit": null
       },
       {
         "amount": null,
         "name": "Zout",
-        "note": null,
+        "note": "",
         "unit": null
       }
     ],
@@ -2659,7 +2659,7 @@
       "Kook de eieren hard en pel ze.",
       "Snijd ze middendoor de lengte, en verwijderd het eigeel.",
       "Prak de dooiers fijn met de tonijn, mayonaise, cayennepeper en zout.",
-      "Vul de halve eieren hiermee."
+      "Vul de halve eieren hiermee, gebruik spuitmond nummer 13."
     ],
     "t": "Gevulde Eieren"
   },
